@@ -1,0 +1,155 @@
+"check","passed"
+"Nine chapters distinguish exploration, analysis and conclusions",TRUE
+"Data1 primary cohort retained",TRUE
+"All 90 original CP1-3 figures preserved",TRUE
+"Preserved map and explorer output IDs actually present in rendered UI",TRUE
+"Navigation follows research questions rather than author names",TRUE
+"Additional analyses integrated into popularity, expansion and prediction chapters",TRUE
+"Reader-facing UI uses analysis purposes rather than internal milestones",TRUE
+"All prediction design options have explanatory labels",TRUE
+"Full research dashboard is the default UI",TRUE
+"EDA, analysis and research claims have distinct navigation groups",TRUE
+"All three RQs preserve their primary evidence",TRUE
+"Secondary charts preserved as expandable evidence",TRUE
+"Speaker-only explanations removed from audience UI",TRUE
+"Country selector exposes removal, clearing and defaults",TRUE
+"All 93 frozen source tables addressable",TRUE
+"59/55/32 market scope calculated from observed calendars",TRUE
+"global excluded from country scopes",TRUE
+"All national markets have display labels",TRUE
+"RQ1 original effect preserved",TRUE
+"RQ2 original effect preserved",TRUE
+"RQ3 expanded-past uncertainty preserved",TRUE
+"All 34,008 future expansion outcomes match first-country entry rows",TRUE
+"Route denominator and probability bounds",TRUE
+"No song repeated in preserved pairs",TRUE
+"Preserved pairs match artist",TRUE
+"Preserved pairs match first country",TRUE
+"Preserved pair stream ratio",TRUE
+"Preserved type criteria",TRUE
+"Original chronological split counts",TRUE
+"Purge separates complete outcome windows from next evaluation",TRUE
+"Day-1 baseline excludes week-one future information",TRUE
+"Legacy baseline never evaluated test",TRUE
+"Actual cached chronological validation metrics",TRUE
+"Validation AUC displayed matches stored result",TRUE
+"Native/Common target lengths reflect actual definitions",TRUE
+"Both Common designs share days 8-90",TRUE
+"Date filter uses daily source exactly",TRUE
+"Reversed dates produce empty selection",TRUE
+"Out-of-range date selection handled",TRUE
+"Unknown artist yields empty selection",TRUE
+"Both initial windows retain primary EDA cohort",TRUE
+"Future activity bounds respect timing",TRUE
+"No negative expansion",TRUE
+"Lazy table cache bounded at eight tables",TRUE
+"Rendered quality_calendar",TRUE
+"Rendered quality_flags",TRUE
+"Rendered market_rank",TRUE
+"Rendered market_streams",TRUE
+"Rendered market_time",TRUE
+"Rendered market_weekday",TRUE
+"Rendered market_similarity",TRUE
+"Rendered pop_relationship",TRUE
+"Rendered pop_history",TRUE
+"Rendered pop_trajectory",TRUE
+"Rendered longevity_threshold",TRUE
+"Rendered expansion_curve",TRUE
+"Rendered reconstruction",TRUE
+"Rendered rq1_effect",TRUE
+"Rendered rq1_curve",TRUE
+"Rendered rq2_curve",TRUE
+"Rendered rq2_effect",TRUE
+"Rendered rq3_curve",TRUE
+"Rendered rq3_probability",TRUE
+"Rendered rq3_extended",TRUE
+"Rendered sensitivity",TRUE
+"Rendered sensitivity_table",TRUE
+"Rendered prediction_design_info",TRUE
+"Rendered prediction_splits",TRUE
+"Rendered prediction_validation",TRUE
+"Rendered prediction_metrics",TRUE
+"Rendered advanced_table_meta",TRUE
+"Rendered advanced_table_view",TRUE
+"Rendered source_catalog",TRUE
+"Rendered eda_info",TRUE
+"Rendered eda_image",TRUE
+"Rendered song_map",TRUE
+"Rendered song_curve",TRUE
+"Rendered route_world",TRUE
+"Rendered route_europe",TRUE
+"Rendered route_table",TRUE
+"Rendered pairs",TRUE
+"Rendered pair_map_a",TRUE
+"Rendered pair_map_b",TRUE
+"Rendered pair_curve",TRUE
+"Rendered underdog",TRUE
+"Rendered quiet",TRUE
+"Rendered quiet_table",TRUE
+"Rendered type_rates",TRUE
+"Rendered type_songs",TRUE
+"Rendered type_map",TRUE
+"Rendered auc_info",TRUE
+"Rendered auc_plot",TRUE
+"Rendered auc_roc",TRUE
+"Rendered auc_table",TRUE
+"Rendered auc_gain",TRUE
+"Metadata and finding quality_calendar",TRUE
+"Metadata and finding quality_flags",TRUE
+"Metadata and finding market_rank",TRUE
+"Metadata and finding market_streams",TRUE
+"Metadata and finding market_time",TRUE
+"Metadata and finding market_weekday",TRUE
+"Metadata and finding market_similarity",TRUE
+"Metadata and finding pop_relationship",TRUE
+"Metadata and finding pop_history",TRUE
+"Metadata and finding pop_trajectory",TRUE
+"Metadata and finding small_start",TRUE
+"Metadata and finding early_spread",TRUE
+"Metadata and finding longevity_threshold",TRUE
+"Metadata and finding expansion_curve",TRUE
+"Metadata and finding reconstruction",TRUE
+"Metadata and finding rq1_effect",TRUE
+"Metadata and finding rq1_curve",TRUE
+"Metadata and finding rq2_curve",TRUE
+"Metadata and finding rq2_effect",TRUE
+"Metadata and finding rq3_curve",TRUE
+"Metadata and finding rq3_probability",TRUE
+"Metadata and finding rq3_extended",TRUE
+"Metadata and finding sensitivity",TRUE
+"Metadata and finding prediction_validation",TRUE
+"Daily filter changes data and denominator",TRUE
+"Date filter does not falsely alter fixed rank aggregates",TRUE
+"Scope intersects actual market support",TRUE
+"Changed market filter market_rank",TRUE
+"Changed market filter market_time",TRUE
+"Changed market filter market_weekday",TRUE
+"Changed market filter market_similarity",TRUE
+"Popularity timing and metric update actual rows",TRUE
+"Changed popularity pop_relationship",TRUE
+"Changed popularity pop_history",TRUE
+"Artist filter applies to genuine matching songs",TRUE
+"Artist and label intersection",TRUE
+"Empty artist condition has no fabricated rows",TRUE
+"Empty plot returns user-facing validation instead of broken render",TRUE
+"Alternate design rq1_curve",TRUE
+"Alternate design rq2_curve",TRUE
+"Alternate design rq2_effect",TRUE
+"Alternate design rq3_curve",TRUE
+"Alternate design rq3_probability",TRUE
+"Alternate design longevity_threshold",TRUE
+"Alternate design expansion_curve",TRUE
+"Alternate design prediction_design_info",TRUE
+"Alternate design advanced_table_view",TRUE
+"RQ3 sensitivity selects actual matching scenarios",TRUE
+"Unsupported sensitivity yields no invented model",TRUE
+"Pre-start country dates distinguished from song absence",TRUE
+"Ten unobserved Vietnamese dates form a labelled gap rather than zero chart rows",TRUE
+"Clearing countries does not fall back to all countries",TRUE
+"Cleared country chart gives explicit selection guidance",TRUE
+"NULL country selection remains empty",TRUE
+"Adding selected countries restores only the exact chosen market days",TRUE
+"Extreme valid type criteria yield explicit empty group",TRUE
+"Empty type map handled",TRUE
+"Unknown route origin handled without fake route",TRUE
+"Common day-1 UI distinguishes known and future bounds",TRUE

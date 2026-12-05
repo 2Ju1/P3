@@ -1,0 +1,34 @@
+{
+  "build": "20261205-focus-2",
+  "default_view": "full research dashboard",
+  "groups": [
+    "연구의 출발점",
+    "01 · 데이터 이해 / EDA",
+    "02 · 검증 / Analysis",
+    "03 · 연구가 말하는 것",
+    "참고 자료"
+  ],
+  "chapter_count": 9,
+  "main_visualization_count": 24,
+  "secondary_collapsible_charts": 12,
+  "primary_rq_plots": [
+    "rq1_effect",
+    "rq2_curve",
+    "rq3_extended"
+  ],
+  "browser_observed": [
+    "Overview to statistics action button",
+    "RQ1 selected by default",
+    "RQ tabs precede supporting tabs",
+    "RQ3 expanded-past chart before secondary timing filter",
+    "conclusion values and uncertainty",
+    "conclusion to RQ2 evidence button",
+    "expand RQ2 supporting plot and inspect real metadata",
+    "EDA market primary and four collapsed supporting plots",
+    "stage-group sidebar",
+    "Overview EDA button opens Data Quality with the calendar as main evidence",
+    "Final reload starts on research direction without compact presentation UI"
+  ],
+  "console_errors_observed": [],
+  "regression_checks_passed": 148
+}

@@ -1,0 +1,22 @@
+{
+  "build": "20261205-calendar-2",
+  "regression_checks_passed": 154,
+  "speaker_only_sections_removed": [
+    "이 앱을 읽는 방법",
+    "18개 원본 변수의 의미",
+    "처리 원칙"
+  ],
+  "visualization": "faceted daily row-count lines with labelled missing-observation intervals",
+  "browser_verified": [
+    "remove United States by chip ×: count 4 to 3",
+    "clear all: 0 selected and explicit guidance",
+    "restore default four countries",
+    "country list addition: Canada, selected count 5",
+    "Korean search Canada after Unicode-normalized scoring",
+    "search result Canada selected successfully",
+    "blue lines, separate market panels and grey missing interval label visible"
+  ],
+  "date_axis": "six-month ticks for full range; shorter periods use finer ticks",
+  "training_rerun": false,
+  "browser_timeout_recovered": true
+}

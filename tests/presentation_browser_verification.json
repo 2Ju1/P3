@@ -1,0 +1,21 @@
+{
+  "build": "20261205-talk-4",
+  "scene_count": 9,
+  "planned_seconds": 600,
+  "source_plots_rendered": 7,
+  "all_scene_headings_observed": true,
+  "previous_next_and_direct_navigation_observed": true,
+  "first_previous_and_last_next_disabled_observed": true,
+  "left_arrow_9_to_8_observed": true,
+  "detail_mode_and_return_to_scene_9_observed": true,
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "document_width": 1440,
+    "deck_width": 1440,
+    "data_scene_controls_bottom": 848.9375
+  },
+  "temporary_viewport_reset": true,
+  "console_errors_observed": [],
+  "actual_timed_rehearsal_performed": false
+}

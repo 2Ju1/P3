@@ -1,0 +1,88 @@
+table,variable,storage_type,meaning_and_calculation,unit,available_at,missing_or_usage_rule,role
+song_metadata,song_id,INTEGER,Data1 URI를 사전순으로 정렬한 동결 버전 내부 정수키,URI당1개,식별용; 원자료 URI와 매핑,항상 존재,식별·설계·품질·표시
+song_metadata,uri,VARCHAR,원본 Spotify track URI; 병합·canonical 추정 없음,곡,곡 관측 시 식별 가능,항상 존재,식별·설계·품질·표시
+song_metadata,track_name,VARCHAR,CP2 대표 곡명,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+song_metadata,artist_names,VARCHAR,표시용 아티스트명,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+song_metadata,artist_uris,VARCHAR,원본 공동 아티스트 URI 목록,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+song_metadata,label,VARCHAR,CP2 대표 레이블; 표시·재현용,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+song_metadata,initial_label,VARCHAR,첫날 시장 관측 레이블 최빈값; 동률 문자열 순,문자열,첫날 종료,표시·이력 연결용; X에 문자열/정수ID 직접 전달 안 함,식별·설계·품질·표시
+song_metadata,first_date,DATE,국가 차트 중 URI 최초 관측일; 발매일 아님,날짜,첫 국가 관측,표시·분할용; 미래 연속 지속기간 아님,식별·설계·품질·표시
+song_metadata,origin_set_id,INTEGER,첫날 등장한 모든 국가 집합을 정렬한 고정 버전 조회키,집합,day0 종료,숫자 자체 입력 금지; 고정59시장 multi-hot으로 연결,식별·설계·품질·표시
+song_metadata,identity_group,VARCHAR,비어 있지 않은 정확한 곡명+artist_uris 문자열의 SHA256; 없으면 URI 기반,분할 후보군,분할 보호용; 모델 입력 아님,항상 존재; 실제 녹음 동일성 확정 아님,식별·설계·품질·표시
+features_at_landmark,song_id,INTEGER,Data1 URI를 사전순으로 정렬한 동결 버전 내부 정수키,URI당1개,식별용; 원자료 URI와 매핑,항상 존재,식별·설계·품질·표시
+features_at_landmark,landmark_day,INTEGER,초기 관측 창 길이 T=1 또는7; 첫날은day0,달력일 수,분석 설계,설계 키; 모델 입력 자체 아님,식별·설계·품질·표시
+features_at_landmark,feature_date,DATE,첫 관측일+T-1; 해당 날짜 종료 뒤 정보 이용,날짜,T일 종료,당일 차트 게시·수집 지연은 별도 운영 고려,식별·설계·품질·표시
+features_at_landmark,feature_window_complete,BOOLEAN,분석 종료2018-12-31까지 초기 창 전체 확보 여부,논리,관측 설계,FALSE 창의 동적 초기 입력은 NA,식별·설계·품질·표시
+features_at_landmark,initial_rank_norm,DOUBLE,시장·날짜별 실제 순위 순서 백분위를 시장 평균→초기 날짜 평균; 0이 좋은 순위,0~1,T일 종료,초기 창 미완료면 NA; 훈련 내 처리,입력 후보
+features_at_landmark,initial_rank_raw,DOUBLE,시장별 원래 순위의 날짜별 평균을 초기 창에서 평균,원래 순위,T일 종료,대체 척도; 기본 X에는 동시 추가 안 함,입력 후보
+features_at_landmark,initial_log_streams,DOUBLE,ln(1+초기 관측 날짜별 국가 차트 streams 합의 평균),자연로그 streams,T일 종료,초기 창 미완료면 NA; 전표본 z표준화 없음,입력 후보
+features_at_landmark,initial_stream_share,DOUBLE,시장·날짜별 차트 streams 합 대비 해당 곡 비중을 날짜별 시장 평균→초기 날짜 평균,0~1 비중,T일 종료,훈련 내 처리; 순위와 중복 후보,입력 후보
+features_at_landmark,initial_markets,BIGINT,day0~T-1에 처음 등장한 국가·지역 수; global 제외,0~59개,T일 종료,초기 창 미완료면 NA,입력 후보
+features_at_landmark,initial_observed_days,BIGINT,day0~T-1 어느 국가에서든 등장한 고유 날짜 수,1~T일,T일 종료,T1에서는 항상1; 훈련 내 상수 제거 가능,입력 후보
+features_at_landmark,initial_chart_size,DOUBLE,초기 관측 시장·날짜 차트 곡 수의 날짜별 평균을 초기 창 평균,곡/시장·일,T일 종료,훈련 내 처리,입력 후보
+features_at_landmark,initial_rank_change,DOUBLE,초기 마지막 관측일 평균 정규화 순위−첫날 평균,백분위 차이,T7 종료에만 입력,T1은 구조적 NA: 첫날 X에서 열 자체 제외,입력 후보
+features_at_landmark,artist_prior_tracks,INTEGER,대상 곡 첫날 이전 기존 아티스트 이력의 고유 URI 수; 공동 아티스트 중 최대,곡 수,day0 직전,과거 미관측은0; 실제 신인이라는 뜻 아님,입력 후보
+features_at_landmark,artist_prior_markets,INTEGER,대상 곡 첫날 이전 아티스트 관측 시장 수; 공동 아티스트 중 최대,시장 수,day0 직전,곡 수와 상관만으로 삭제하지 않음,입력 후보
+features_at_landmark,label_prior_tracks,INTEGER,최초 관측일 이전 레이블 고유 URI 수; 첫날 최빈 레이블 연결,곡 수,day0 직전,레이블 비어 있음/Unknown이면 NA; label_missing 병행,입력 후보
+features_at_landmark,label_prior_streams,DOUBLE,최초 관측일 이전 레이블 국가 차트 streams 합,streams 합,day0 직전,레이블 불명은 NA; 2^53 미만 numeric 정확성 점검,입력 후보
+features_at_landmark,label_missing,BOOLEAN,최초 레이블 빈 값 또는 대소문자 무시 Unknown,논리,day0 종료,TRUE도 유지; 자동 행 삭제 없음,입력 후보
+features_at_landmark,entry_year,INTEGER,최초 국가 관측 연도,연도,day0,후보; 훈련2017만이면 상수여서 학습 가능한 연도 효과 없음,입력 후보
+features_at_landmark,entry_month,INTEGER,최초 국가 관측 월 1~12,월,day0,범주형 또는 고정 sin/cos; 훈련 내 인코딩,입력 후보
+features_at_landmark,entry_weekday,INTEGER,최초 국가 관측 요일; 일요일0~토요일6,요일,day0,범주형/순환 인코딩을 훈련 설계에서 선택,입력 후보
+features_at_landmark,origin_set_id,INTEGER,첫날 등장한 모든 국가 집합을 정렬한 고정 버전 조회키,집합,day0 종료,숫자 자체 입력 금지; 고정59시장 multi-hot으로 연결,입력 후보
+targets_after_landmark,song_id,INTEGER,Data1 URI를 사전순으로 정렬한 동결 버전 내부 정수키,URI당1개,식별용; 원자료 URI와 매핑,항상 존재,식별·설계·품질·표시
+targets_after_landmark,target_start_day,INTEGER,후속 창 시작 offset=1 또는7; 정답키,달력일 offset,설계,특징의 landmark와 design_definitions로 연결,식별·설계·품질·표시
+targets_after_landmark,future_start_date,DATE,first_date+target_start_day,날짜,설계,정답 창 경계; X로 전달하지 않음,결과·정답 회계
+targets_after_landmark,future_end_date,DATE,first_date+89,날짜,설계,미래 관측 미완료일 수도 있음,결과·정답 회계
+targets_after_landmark,future_window_days,INTEGER,90−target_start_day:89일 또는83일,일 수,설계상 사전 알려짐,결과 날짜 수의 상한,결과·정답 회계
+targets_after_landmark,target_complete,BOOLEAN,first_date+89<=2018-12-31,논리,관측 설계,FALSE인 실제 성과는 NA;0 대입 금지,결과·정답 회계
+targets_after_landmark,target_baseline_markets,BIGINT,정답 창 시작 전 누적 시장 수; target_start_day에 종속,시장 수,해당 baseline 창 종료,common T1에서 M7은 미래값: X·offset·학습 가중치·예측 상한으로 사용 금지,결과·정답 회계
+targets_after_landmark,target_baseline_days,BIGINT,정답 창 시작 전 고유 등장일,일 수,해당 baseline 창 종료,common T1에서 첫7일 값은 정답 회계용뿐,결과·정답 회계
+targets_after_landmark,additional_markets,BIGINT,정답 창에 첫 등장한 시장의 고유 수,개수,미래 창 종료,미완료 NA; 최초7일 이후 정답은 T1/T7이 동일 행 참조,결과·정답 회계
+targets_after_landmark,any_additional_market,BOOLEAN,additional_markets>0,논리,미래 창 종료,미완료 NA,결과·정답 회계
+targets_after_landmark,future_days,BIGINT,후속 창 내 어느 국가 차트에서든 관측된 고유 날짜 수,0~89 또는0~83일,미래 창 종료,원본 days_on_chart 사용 안 함; 미완료 NA,결과·정답 회계
+targets_after_landmark,total90_markets,BIGINT,day0~89 고유 시장 수=baseline 시장+추가 시장,0~59개,90일 종료,native 설계에서는 초기 시장+예측 추가 시장으로 복원 가능,결과·정답 회계
+targets_after_landmark,total90_days,BIGINT,day0~89 고유 등장일=baseline 일수+미래 등장일,1~90일,90일 종료,native 설계에서 초기 등장일+미래 등장일로 복원,결과·정답 회계
+targets_after_landmark,remaining_market_opportunities,BIGINT,59−target_baseline_markets,시장 수,baseline 종료,common T1의 M7 기반 값은 미래 정보; 알려진 예측 상한은59−M1,결과·정답 회계
+targets_after_landmark,total90_days_group,VARCHAR,전체90일 고유 등장일을1-7/8-30/31-60/61-90으로 구분,그룹,90일 종료,미완료 NA; 미래 등장일 그룹과 분리,결과·정답 회계
+targets_after_landmark,future_days_group,VARCHAR,후속 등장일을0/1-7/8-30/31-60/61-83 또는61-89로 구분,그룹,미래 창 종료,0그룹 존재; 전체90일 분류와 동일하지 않음,결과·정답 회계
+cohort_and_quality,song_id,INTEGER,Data1 URI를 사전순으로 정렬한 동결 버전 내부 정수키,URI당1개,식별용; 원자료 URI와 매핑,항상 존재,식별·설계·품질·표시
+cohort_and_quality,complete_90_calendar,BOOLEAN,90개 달력일 확보,논리,설계,불충분하면 정답 미관측,식별·설계·품질·표시
+cohort_and_quality,left_origin,BOOLEAN,최초 관측이 하나 이상의 진입 시장 관측 시작일과 겹침,논리,설계,기본 분할 제외·데이터에는 보존,식별·설계·품질·표시
+cohort_and_quality,primary_34008,BOOLEAN,90일 확보 및 NOT left_origin,논리,설계,기본 기술통계·예측 설계 대상,식별·설계·품질·표시
+cohort_and_quality,cp3_common_33938,BOOLEAN,기존 CP3 동일표본 회귀용 레이블 완전사례,논리,설계,예측 기본 행 선택에 쓰지 않음,식별·설계·품질·표시
+cohort_and_quality,label_missing,BOOLEAN,최초 레이블 빈 값 또는 대소문자 무시 Unknown,논리,day0 종료,TRUE도 유지; 자동 행 삭제 없음,식별·설계·품질·표시
+cohort_and_quality,track_name_missing,BOOLEAN,곡명 결측 표시,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,artist_id_missing,BOOLEAN,아티스트 ID 결측 표시,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,title_artist_multiple_uris,BOOLEAN,정확한 곡명·아티스트 문자열에 복수 URI 존재,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,candidate_uri_count,INTEGER,동일 문자열 후보군 URI 수; 임의 병합하지 않음,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,artist_uri_versions,BIGINT,기간 중 관측 아티스트 ID 문자열 버전 수,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,label_versions,BIGINT,기간 중 레이블 버전 수,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,release_versions,BIGINT,기간 중 발매일 버전 수,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,valid_release_lag,BOOLEAN,기존 발매일 유효성 품질 플래그; 입력 아님,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,remaining_days,BIGINT,2018-12-31까지 남은 달력일수,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,first_day_label_ambiguous,BOOLEAN,첫날 국가별 레이블 문자열이 둘 이상,논리,첫날 종료,"1곡 해당; 최빈값, 동률 시 문자열 순서로 선택",식별·설계·품질·표시
+cohort_and_quality,artist_history_last_date,DATE,사용한 아티스트 이력의 마지막 날짜,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,label_history_last_date,DATE,사용한 레이블 이력의 마지막 날짜,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+cohort_and_quality,first_label_differs_from_canonical,BOOLEAN,첫날 최빈 레이블이 CP2 대표 레이블과 다름,논리,품질 검토,현재0곡; 규칙 자체를 시점별로 명시,식별·설계·품질·표시
+cohort_and_quality,inclusion_reason,VARCHAR,관측 미완료/경계/기본 집단 구분,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+origin_sets,origin_set_id,INTEGER,첫날 등장한 모든 국가 집합을 정렬한 고정 버전 조회키,집합,day0 종료,숫자 자체 입력 금지; 고정59시장 multi-hot으로 연결,식별·설계·품질·표시
+origin_sets,origin_set,VARCHAR,첫날 동시 진입 국가 전체를 |로 연결한 정렬 집합,국가 집합,day0 종료,국적·원산지로 해석하지 않음,식별·설계·품질·표시
+origin_market_membership,origin_set_id,INTEGER,첫날 등장한 모든 국가 집합을 정렬한 고정 버전 조회키,집합,day0 종료,숫자 자체 입력 금지; 고정59시장 multi-hot으로 연결,식별·설계·품질·표시
+origin_market_membership,country,VARCHAR,국가·지역 시장 코드; global 제외한 고정59개 범위,시장,해당 관측 시,다른 팀 데이터의 global 여부를 명시적으로 맞춤,식별·설계·품질·표시
+design_definitions,design_id,VARCHAR,특징 시점과 정답 창을 연결하는 설계 식별자,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+design_definitions,landmark_day,INTEGER,초기 관측 창 길이 T=1 또는7; 첫날은day0,달력일 수,분석 설계,설계 키; 모델 입력 자체 아님,식별·설계·품질·표시
+design_definitions,target_start_day,INTEGER,후속 창 시작 offset=1 또는7; 정답키,달력일 offset,설계,특징의 landmark와 design_definitions로 연결,식별·설계·품질·표시
+design_definitions,future_window_days,INTEGER,90−target_start_day:89일 또는83일,일 수,설계상 사전 알려짐,결과 날짜 수의 상한,식별·설계·품질·표시
+design_definitions,description,VARCHAR,설계 설명,표의 행 단위,품질·표시 또는 연구 설계,원본 결측 유지; 수치0 임의 대입 없음,식별·설계·품질·표시
+historical_horizons,song_id,INTEGER,Data1 URI를 사전순으로 정렬한 동결 버전 내부 정수키,URI당1개,식별용; 원자료 URI와 매핑,항상 존재,식별·설계·품질·표시
+historical_horizons,horizon,INTEGER,누적 첫1·7·14·90개 달력일 길이,일 수,설계,기존 후보 보존; 미래 성과 그룹과 다른 정의,식별·설계·품질·표시
+historical_horizons,complete_calendar,BOOLEAN,해당 horizon의 전체 달력 창 확보 여부,논리,설계,FALSE 누적 성과는 NA,결과·정답 회계
+historical_horizons,cumulative_markets,BIGINT,first_date부터horizon-1일까지 누적 시장 수,시장 수,horizon 종료,달력 창 미완료면 NA,결과·정답 회계
+historical_horizons,cumulative_unique_days,BIGINT,같은 누적 창 내 국가 차트 고유 등장일 수,일 수,horizon 종료,원본 누적 변수 아님; 미완료 NA,결과·정답 회계
+split_assignments,song_id,INTEGER,Data1 URI를 사전순으로 정렬한 동결 버전 내부 정수키,URI당1개,식별용; 원자료 URI와 매핑,항상 존재,식별·설계·품질·표시
+split_assignments,identity_group,VARCHAR,비어 있지 않은 정확한 곡명+artist_uris 문자열의 SHA256; 없으면 URI 기반,분할 후보군,분할 보호용; 모델 입력 아님,항상 존재; 실제 녹음 동일성 확정 아님,식별·설계·품질·표시
+split_assignments,first_date,DATE,국가 차트 중 URI 최초 관측일; 발매일 아님,날짜,첫 국가 관측,표시·분할용; 미래 연속 지속기간 아님,식별·설계·품질·표시
+split_assignments,outcome_end_date,DATE,first_date+89; purge 검사에 사용,날짜,설계,X 제외,식별·설계·품질·표시
+split_assignments,base_role,VARCHAR,시간·관측 조건만 적용한 분할; 후보URI군 격리 전,분할,연구 설계,X 제외,식별·설계·품질·표시
+split_assignments,split_role,VARCHAR,최종train/validation/test/purge/경계/미완료/식별 후보군 중복 제외,분할,연구 설계,X 제외; 결과값을 보고 조정한 분할 아님,식별·설계·품질·표시

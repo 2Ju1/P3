@@ -1,0 +1,1507 @@
+<body class="bslib-page-fill bslib-gap-spacing bslib-flow-mobile html-fill-container bslib-page-sidebar" style="padding:0px;gap:0px;">
+  <div class="navbar navbar-static-top">
+    <div class="container-fluid">
+      <div class="app-brand">
+        <strong>PRISM</strong>
+        <span>RESEARCH / DATA 1</span>
+      </div>
+    </div>
+  </div>
+  <div class="bslib-sidebar-layout bslib-mb-spacing html-fill-item" data-bslib-sidebar-border="false" data-bslib-sidebar-border-radius="false" data-bslib-sidebar-init="TRUE" data-collapsible-desktop="true" data-collapsible-mobile="true" data-open-desktop="open" data-open-mobile="closed" data-require-bs-caller="layout_sidebar()" data-require-bs-version="5" style="--_sidebar-width:264px;--_sidebar-bg:#141B20;--_sidebar-fg:#F1F5F9;">
+    <div class="main">
+      <main class="bslib-page-main bslib-gap-spacing">
+        <div class="research-main">
+          <div class="tabbable">
+            <ul class="nav nav-hidden shiny-tab-input" id="story_nav" data-tabsetid="7938">
+              <li class="active">
+                <a href="#tab-7938-1" data-toggle="tab" data-bs-toggle="tab" data-value="overview">Overview</a>
+              </li>
+              <li>
+                <a href="#tab-7938-2" data-toggle="tab" data-bs-toggle="tab" data-value="quality">Data Quality</a>
+              </li>
+              <li>
+                <a href="#tab-7938-3" data-toggle="tab" data-bs-toggle="tab" data-value="market">Market &amp; Time</a>
+              </li>
+              <li>
+                <a href="#tab-7938-4" data-toggle="tab" data-bs-toggle="tab" data-value="popularity">Popularity Patterns</a>
+              </li>
+              <li>
+                <a href="#tab-7938-5" data-toggle="tab" data-bs-toggle="tab" data-value="longevity">Longevity &amp; Expansion</a>
+              </li>
+              <li>
+                <a href="#tab-7938-6" data-toggle="tab" data-bs-toggle="tab" data-value="statistics">Statistical Analysis</a>
+              </li>
+              <li>
+                <a href="#tab-7938-7" data-toggle="tab" data-bs-toggle="tab" data-value="prediction">Prediction</a>
+              </li>
+              <li>
+                <a href="#tab-7938-8" data-toggle="tab" data-bs-toggle="tab" data-value="advanced">Advanced Explorer</a>
+              </li>
+            </ul>
+            <div class="tab-content" data-tabsetid="7938">
+              <div class="tab-pane active" data-value="overview" id="tab-7938-1">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 01 / DATA 1</div>
+                  <h1>What Drives Chart Longevity
+and Cross-Market Expansion?</h1>
+                  <p class="page-question">곡의 차트 지속성과 국가 간 확산은 무엇과 관련될까?</p>
+                  <p class="page-summary">일별 기록의 의미를 확인하고, 초기 인기와 이후 성과를 분리한 뒤, 예측에 사용할 정보와 목표를 정합니다.</p>
+                </div>
+                <div class="kpi-grid">
+                  <div class="kpi-card">
+                    <span class="kpi-label">일별 원자료 기록</span>
+                    <strong>7,170,112</strong>
+                    <span class="kpi-note">곡 × 시장 × 날짜 · global 포함</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">국가 차트의 고유 곡</span>
+                    <strong>42,289</strong>
+                    <span class="kpi-note">Spotify URI 기준</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">90일 EDA 코호트</span>
+                    <strong>34,008</strong>
+                    <span class="kpi-note">완전한 90일 · 시작 경계 제외</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">RQ 공통 조정 코호트</span>
+                    <strong>33,938</strong>
+                    <span class="kpi-note">레이블 불명확 70곡 보류</span>
+                  </div>
+                </div>
+                <section class="research-card">
+                  <h3>Project2에서 남았던 질문</h3>
+                  <div class="comparison-grid">
+                    <div>
+                      <h4>Project2 · 2023–2024</h4>
+                      <p>47,044곡의 요약 자료로 활동일과 진입 국가 수의 관계를 확인했습니다.</p>
+                      <ul>
+                        <li>국가·날짜별 기록과 확산 순서를 볼 수 없음</li>
+                        <li>원자료→요약 생성 과정과 global·곡 통합 기준을 완전히 확인하지 못함</li>
+                        <li>같은 90일의 활동과 확산만으로 시간 방향을 알기 어려움</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4>Data1 · 2017–2018</h4>
+                      <p>일별 관측 자료에서 단위·달력·시장 범위를 검토하고 관계를 다시 구성합니다.</p>
+                      <ul>
+                        <li>실제 날짜로 고유 등장일·국가 첫 진입 재계산</li>
+                        <li>초기 인기·동시 진입·과거 이력과 미래 성과 분리</li>
+                        <li>초기 국가 하한·추가 확산 기회·관측 경계 반영</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="insight caution">
+                    <span class="insight-label">해석의 범위</span>
+                    <p>새 자료를 이용한 기존 방식의 재구성입니다. 두 시기의 결과 차이를 전처리 개선만의 효과로 설명하지 않습니다.</p>
+                  </div>
+                </section>
+                <div class="question-grid">
+                  <section class="research-card">
+                    <h3>RQ1 · 오래 남은 곡은 더 넓게 퍼질까?</h3>
+                    <div class="headline-number">+0.731개국</div>
+                    <p>90일 중 활동 7→30일의 조건부 차이</p>
+                    <p class="muted">95% 구간 0.482~0.980 · 같은 창의 관련성</p>
+                    <button class="btn btn-default action-button btn-outline-primary" id="open_rq1" type="button"><span class="action-label">질문과 결과 읽기</span></button>
+                  </section>
+                  <section class="research-card">
+                    <h3>RQ2 · 좋은 첫 순위는 오래 남을까?</h3>
+                    <div class="headline-number">+23.041일</div>
+                    <p>첫날 상대 순위 0.8→0.2와 이후 활동일</p>
+                    <p class="muted">95% 구간 18.227~27.855 · 이후 2–90일</p>
+                    <button class="btn btn-default action-button btn-outline-primary" id="open_rq2" type="button"><span class="action-label">질문과 결과 읽기</span></button>
+                  </section>
+                  <section class="research-card">
+                    <h3>RQ3 · 좋은 첫 순위는 더 멀리 갈까?</h3>
+                    <div class="headline-number">관계가 불확실</div>
+                    <p>과거 성과를 넓게 보정한 추가 국가 차이</p>
+                    <p class="muted">−0.087개국 · 구간 −0.377~0.203</p>
+                    <button class="btn btn-default action-button btn-outline-primary" id="open_rq3" type="button"><span class="action-label">질문과 결과 읽기</span></button>
+                  </section>
+                </div>
+                <div class="explain-diagram">
+                  <div class="diagram-head">
+                    <strong>연구 파이프라인</strong>
+                    <span class="diagram-badge">분석 설계</span>
+                  </div>
+                  <div class="diagram-nodes">
+                    <div class="diagram-node">CP1 · 관측과 품질</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">CP2 · 시장·인기·성과 EDA</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">CP3 · RQ와 민감도</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">CP4 · 예측·배포 데이터</div>
+                  </div>
+                  <p class="diagram-caption">앞 단계의 발견이 다음 단계의 변수와 설계를 정합니다. 모든 관련성이 인과관계나 표본 밖 예측력을 뜻하지는 않습니다.</p>
+                </div>
+                <div class="next-step">
+                  <i class="fas fa-arrow-right" role="presentation" aria-label="arrow-right icon"></i>
+                  <span>Data Quality → 먼저 원자료 한 행과 관측 가능한 범위를 확인합니다.</span>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="quality" id="tab-7938-2">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 02 / DATA 1</div>
+                  <h1>Data Quality</h1>
+                  <p class="page-question">원자료의 숫자는 무엇을 기록하고, 무엇을 놓치고 있을까?</p>
+                  <p class="page-summary">분석 단위·시장 관측 달력·메타데이터의 의미를 확인한 뒤 변수와 표본을 정합니다.</p>
+                </div>
+                <div class="explain-diagram">
+                  <div class="diagram-head">
+                    <strong>원자료 한 행에서 분석 단위로</strong>
+                    <span class="diagram-badge">분석 설계</span>
+                  </div>
+                  <div class="diagram-nodes">
+                    <div class="diagram-node">곡 URI × 국가·지역 × 날짜
+한 차트 기록</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">곡 × 날짜
+같은 날 여러 시장은 하루</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">곡 × 시장
+진입·연속 구간·재진입</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">곡 × 첫 90일
+지속성·확산</div>
+                  </div>
+                  <p class="diagram-caption">곡×날짜와 곡×시장 집계는 서로 다른 분기입니다. global은 별도 차트로 보존하고 국가 수·국가 스트리밍에서 제외합니다.</p>
+                </div>
+                <section class="research-card">
+                  <h3>18개 원본 변수의 의미</h3>
+                  <div class="datatables html-widget html-widget-output shiny-report-size html-fill-item" id="variable_dictionary" style="width:100%;height:auto;"></div>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>동결된 CP2 변수 정의서입니다. 원본 entry_rank·peak_rank·days_on_chart는 실제 관측 날짜로 재계산한 지표와 구분합니다.</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>시장별로 정말 같은 차트를 관측했을까?</h3>
+                  <p class="viz-question">관측 시작일과 일별 차트 행 수는 시장마다 같은가?</p>
+                  <div class="filter-box">
+                    <div class="form-group shiny-input-container">
+                      <label class="control-label" id="quality_countries-label" for="quality_countries">표시할 시장 · 최대 6개</label>
+                      <div>
+                        <select class="shiny-input-select form-control" id="quality_countries" multiple="multiple"><option value="ar">아르헨티나</option>
+<option value="at">오스트리아</option>
+<option value="au">호주</option>
+<option value="be">벨기에</option>
+<option value="bg">불가리아</option>
+<option value="bo">볼리비아</option>
+<option value="br">브라질</option>
+<option value="ca">캐나다</option>
+<option value="ch">스위스</option>
+<option value="cl">칠레</option>
+<option value="co">콜롬비아</option>
+<option value="cr">코스타리카</option>
+<option value="cz">체코</option>
+<option value="de">독일</option>
+<option value="dk">덴마크</option>
+<option value="do">도미니카공화국</option>
+<option value="ec">에콰도르</option>
+<option value="ee">에스토니아</option>
+<option value="es">스페인</option>
+<option value="fi">핀란드</option>
+<option value="fr">프랑스</option>
+<option value="gb" selected>영국</option>
+<option value="gr">그리스</option>
+<option value="gt">과테말라</option>
+<option value="hk">홍콩</option>
+<option value="hn">온두라스</option>
+<option value="hu">헝가리</option>
+<option value="id">인도네시아</option>
+<option value="ie">아일랜드</option>
+<option value="is">아이슬란드</option>
+<option value="it">이탈리아</option>
+<option value="jp" selected>일본</option>
+<option value="lt">리투아니아</option>
+<option value="lu">룩셈부르크</option>
+<option value="lv">라트비아</option>
+<option value="mx">멕시코</option>
+<option value="my">말레이시아</option>
+<option value="ni">니카라과</option>
+<option value="nl">네덜란드</option>
+<option value="no">노르웨이</option>
+<option value="nz">뉴질랜드</option>
+<option value="pa">파나마</option>
+<option value="pe">페루</option>
+<option value="ph">필리핀</option>
+<option value="pl">폴란드</option>
+<option value="pt">포르투갈</option>
+<option value="py">파라과이</option>
+<option value="ro">루마니아</option>
+<option value="se">스웨덴</option>
+<option value="sg">싱가포르</option>
+<option value="sk">슬로바키아</option>
+<option value="sv">엘살바도르</option>
+<option value="th">태국</option>
+<option value="tr">튀르키예</option>
+<option value="tw">대만</option>
+<option value="us" selected>미국</option>
+<option value="uy">우루과이</option>
+<option value="vn" selected>베트남</option>
+<option value="za">남아프리카공화국</option></select>
+                        <script type="application/json" data-for="quality_countries">{"maxItems":6,"plugins":["selectize-plugin-a11y"]}</script>
+                      </div>
+                    </div>
+                    <div id="quality_dates" class="shiny-date-range-input form-group shiny-input-container">
+                      <label class="control-label" id="quality_dates-label" for="quality_dates">달력 표시 기간</label>
+                      <div class="input-daterange input-group input-group-sm">
+                        <input class="form-control" type="text" aria-labelledby="quality_dates-label" title="Date format: yyyy-mm-dd" data-date-language="en" data-date-week-start="0" data-date-format="yyyy-mm-dd" data-date-start-view="month" data-min-date="2017-01-01" data-max-date="2018-12-31" data-initial-date="2017-01-01" data-date-autoclose="true"/>
+                        <span class="input-group-addon input-group-prepend input-group-append">
+                          <span class="input-group-text"> to </span>
+                        </span>
+                        <input class="form-control" type="text" aria-labelledby="quality_dates-label" title="Date format: yyyy-mm-dd" data-date-language="en" data-date-week-start="0" data-date-format="yyyy-mm-dd" data-date-start-view="month" data-min-date="2017-01-01" data-max-date="2018-12-31" data-initial-date="2018-12-31" data-date-autoclose="true"/>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="shiny-plot-output html-fill-item" id="quality_calendar" style="width:100%;height:300px;"></div>
+                  <div id="quality_calendar_meta" class="shiny-html-output"></div>
+                  <div id="quality_calendar_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    시장 관측 시작 전을 곡의 미등장으로 처리하면 진입 시점과 확산이 왜곡될 수 있습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP1 market_calendar. 시장×날짜당 한 칸이며 색은 해당 날짜의 차트 기록 수입니다. 미관측 날짜는 NA로 구분합니다. 이 필터는 달력과 아래 표본 정보만 바꾸며 RQ 모형은 바꾸지 않습니다.</p>
+                      <p class="source-note">시각화 ID: quality_calendar</p>
+                    </div>
+                  </details>
+                </section>
+                <div class="explain-diagram">
+                  <div class="diagram-head">
+                    <strong>관측 경계와 90일 창</strong>
+                    <span class="diagram-badge">분석 설계</span>
+                  </div>
+                  <div class="diagram-nodes">
+                    <div class="diagram-node">2017.01.01 관측 시작
+이전 경력은 알 수 없음</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">처음부터 있던 곡
+실제 첫 진입인지 불확실</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">늦게 들어온 곡
+90일 결과 미완료 가능</div>
+                  </div>
+                  <p class="diagram-caption">주 분석은 시작 경계 후보를 제외하고 완전한 90일을 확보합니다. 미완료 미래 결과는 0으로 채우지 않습니다.</p>
+                </div>
+                <section class="research-card viz-card">
+                  <h3>날짜와 누적 변수는 그대로 믿어도 될까?</h3>
+                  <p class="viz-question">품질 표식이 어떤 변수의 사용을 제한하는가?</p>
+                  <div class="shiny-plot-output html-fill-item" id="quality_flags" style="width:100%;height:280px;"></div>
+                  <div id="quality_flags_meta" class="shiny-html-output"></div>
+                  <div id="quality_flags_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    발매일은 무조건적인 신곡 선택 기준으로 쓰지 않고, 미래 최고 순위·최종 누적일은 초기 예측 입력에서 제외합니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP1 date_quality의 전체 행 기준 비율입니다. 평가 가능한 행 수와 전체 행 분모는 구분합니다. 필터 없는 전체 자료 점검이며 오류 원인을 확정하지 않습니다.</p>
+                      <p class="source-note">시각화 ID: quality_flags</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card">
+                  <h3>처리 원칙</h3>
+                  <div class="principle-grid">
+                    <p>
+                      <strong>중복 · </strong>
+                      완전 중복은 제거하고 값이 충돌하는 기록은 표시해 보존
+                    </p>
+                    <p>
+                      <strong>발매일 · </strong>
+                      역전 기록을 임의 삭제하지 않고 민감도에 활용
+                    </p>
+                    <p>
+                      <strong>결측 · </strong>
+                      레이블 70곡을 기술통계에 유지하고 조정 표본에서 구분
+                    </p>
+                    <p>
+                      <strong>관측 · </strong>
+                      차트 미등장은 전체 음악 소비량 0을 뜻하지 않음
+                    </p>
+                  </div>
+                </section>
+                <div class="next-step">
+                  <i class="fas fa-arrow-right" role="presentation" aria-label="arrow-right icon"></i>
+                  <span>Market &amp; Time → 같은 순위도 시장의 차트 길이와 소비 규모에 따라 의미가 다릅니다.</span>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="market" id="tab-7938-3">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 03 / DATA 1</div>
+                  <h1>Market &amp; Time</h1>
+                  <p class="page-question">같은 50위, 같은 스트리밍 수가 같은 인기를 뜻할까?</p>
+                  <p class="page-summary">시장별 절대 규모와 시장 내부의 상대적 위치를 구분합니다. 날짜 필터는 일별 자료가 있는 시계열에만 적용합니다.</p>
+                </div>
+                <div class="filter-box">
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="market_scope-label" for="market_scope">비교 가능한 시장 범위</label>
+                    <div>
+                      <select id="market_scope" class="shiny-input-select"><option value="all59" selected>전체 59시장</option>
+<option value="stable55">730일 관측 55시장</option>
+<option value="complete200">매일 Top200 32시장</option></select>
+                      <script type="application/json" data-for="market_scope" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="market_countries-label" for="market_countries">비교 시장 · 최대 8개</label>
+                    <div>
+                      <select class="shiny-input-select form-control" id="market_countries" multiple="multiple"><option value="ar">아르헨티나</option>
+<option value="at">오스트리아</option>
+<option value="au">호주</option>
+<option value="be">벨기에</option>
+<option value="bg">불가리아</option>
+<option value="bo">볼리비아</option>
+<option value="br" selected>브라질</option>
+<option value="ca">캐나다</option>
+<option value="ch">스위스</option>
+<option value="cl">칠레</option>
+<option value="co">콜롬비아</option>
+<option value="cr">코스타리카</option>
+<option value="cz">체코</option>
+<option value="de">독일</option>
+<option value="dk">덴마크</option>
+<option value="do">도미니카공화국</option>
+<option value="ec">에콰도르</option>
+<option value="ee">에스토니아</option>
+<option value="es">스페인</option>
+<option value="fi">핀란드</option>
+<option value="fr">프랑스</option>
+<option value="gb" selected>영국</option>
+<option value="gr">그리스</option>
+<option value="gt">과테말라</option>
+<option value="hk">홍콩</option>
+<option value="hn">온두라스</option>
+<option value="hu">헝가리</option>
+<option value="id">인도네시아</option>
+<option value="ie">아일랜드</option>
+<option value="is">아이슬란드</option>
+<option value="it">이탈리아</option>
+<option value="jp" selected>일본</option>
+<option value="lt">리투아니아</option>
+<option value="lu">룩셈부르크</option>
+<option value="lv">라트비아</option>
+<option value="mx">멕시코</option>
+<option value="my">말레이시아</option>
+<option value="ni">니카라과</option>
+<option value="nl">네덜란드</option>
+<option value="no">노르웨이</option>
+<option value="nz">뉴질랜드</option>
+<option value="pa">파나마</option>
+<option value="pe">페루</option>
+<option value="ph">필리핀</option>
+<option value="pl">폴란드</option>
+<option value="pt">포르투갈</option>
+<option value="py">파라과이</option>
+<option value="ro">루마니아</option>
+<option value="se">스웨덴</option>
+<option value="sg">싱가포르</option>
+<option value="sk">슬로바키아</option>
+<option value="sv">엘살바도르</option>
+<option value="th">태국</option>
+<option value="tr">튀르키예</option>
+<option value="tw">대만</option>
+<option value="us" selected>미국</option>
+<option value="uy">우루과이</option>
+<option value="vn">베트남</option>
+<option value="za">남아프리카공화국</option></select>
+                      <script type="application/json" data-for="market_countries">{"maxItems":8,"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                </div>
+                <div class="explain-diagram">
+                  <div class="diagram-head">
+                    <strong>차트 길이에 따른 상대 순위</strong>
+                    <span class="diagram-badge">가상 예시 · 실제 추정치 아님</span>
+                  </div>
+                  <div class="diagram-nodes">
+                    <div class="diagram-node">가상 시장 A · 200곡 중 10번째
+정규화 위치 약 0.045</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">가상 시장 B · 50곡 중 10번째
+정규화 위치 약 0.184</div>
+                    <span class="diagram-arrow">→</span>
+                    <div class="diagram-node">0에 가까울수록 상위
+차트 내 관측 위치를 비교</div>
+                  </div>
+                  <p class="diagram-caption">정규화 순위 = (관측 순위 순서−1)/(그 시장·날짜의 기록 수−1). 순위 숫자에 빈칸이 있으면 원래 rank 값 대신 관측 순서를 사용합니다. 기록이 1개면 정의되지 않습니다.</p>
+                </div>
+                <section class="research-card viz-card">
+                  <h3>절대 소비량과 상대 소비량을 나누어 보기</h3>
+                  <p class="viz-question">국가 간 스트리밍 격차는 정규화 뒤에도 같은가?</p>
+                  <div class="filter-box">
+                    <div class="form-group shiny-input-container">
+                      <label class="control-label" id="market_popularity-label" for="market_popularity">세로축 인기 지표</label>
+                      <div>
+                        <select id="market_popularity" class="shiny-input-select"><option value="mean_streams" selected>절대 스트리밍 평균 · 로그 축</option>
+<option value="mean_log_z">시장·날짜 내부 표준화 log 스트리밍</option>
+<option value="mean_share">해당 차트 스트리밍 점유율</option></select>
+                        <script type="application/json" data-for="market_popularity" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="shiny-plot-output html-fill-item" id="market_rank" style="width:100%;height:320px;"></div>
+                  <div id="market_rank_meta" class="shiny-html-output"></div>
+                  <div id="market_rank_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    순위·차트 내 점유율·절대 스트리밍은 다른 정보를 담습니다. 초기 인기 Input을 하나의 척도로 단정하지 않습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP2 market_rank_streams. 2017–2018 전체 기간에서 시장·순위별 집계입니다. mean_log_z는 각 시장·날짜 안에서 log(streams)를 표준화한 값의 평균입니다. 아래 날짜 필터는 이 그래프에 적용되지 않습니다.</p>
+                      <p class="source-note">시각화 ID: market_rank</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>스트리밍 분포의 긴 꼬리</h3>
+                  <p class="viz-question">기록 대부분과 큰 스트리밍 기록 사이의 차이는 얼마나 큰가?</p>
+                  <div class="shiny-plot-output html-fill-item" id="market_streams" style="width:100%;height:280px;"></div>
+                  <div id="market_streams_meta" class="shiny-html-output"></div>
+                  <div id="market_streams_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    로그 척도를 검토하되 큰 값이라는 이유만으로 유효 기록을 제거하지 않습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP2 rank_stream_bins에서 선택한 시장의 n을 log10 스트리밍 구간별로 합산합니다. 구간 집계이며 개별 원자료를 표본 추출하지 않습니다. 전체 2017–2018 고정 기간입니다.</p>
+                      <p class="source-note">시각화 ID: market_streams</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>차트의 변화는 언제 커질까?</h3>
+                  <p class="viz-question">선택한 시장·날짜에서 스트리밍과 교체율은 어떻게 움직이는가?</p>
+                  <div class="filter-box">
+                    <div id="market_dates" class="shiny-date-range-input form-group shiny-input-container">
+                      <label class="control-label" id="market_dates-label" for="market_dates">시계열에 적용할 날짜</label>
+                      <div class="input-daterange input-group input-group-sm">
+                        <input class="form-control" type="text" aria-labelledby="market_dates-label" title="Date format: yyyy-mm-dd" data-date-language="en" data-date-week-start="0" data-date-format="yyyy-mm-dd" data-date-start-view="month" data-min-date="2017-01-01" data-max-date="2018-12-31" data-initial-date="2017-01-01" data-date-autoclose="true"/>
+                        <span class="input-group-addon input-group-prepend input-group-append">
+                          <span class="input-group-text"> to </span>
+                        </span>
+                        <input class="form-control" type="text" aria-labelledby="market_dates-label" title="Date format: yyyy-mm-dd" data-date-language="en" data-date-week-start="0" data-date-format="yyyy-mm-dd" data-date-start-view="month" data-min-date="2017-01-01" data-max-date="2018-12-31" data-initial-date="2018-12-31" data-date-autoclose="true"/>
+                      </div>
+                    </div>
+                    <div class="form-group shiny-input-container">
+                      <label class="control-label" id="market_time_metric-label" for="market_time_metric">시계열 지표</label>
+                      <div>
+                        <select id="market_time_metric" class="shiny-input-select"><option value="streams" selected>일별 차트 스트리밍</option>
+<option value="tracks">관측 곡 수</option>
+<option value="turnover">차트 교체율</option></select>
+                        <script type="application/json" data-for="market_time_metric" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="shiny-plot-output html-fill-item" id="market_time" style="width:100%;height:310px;"></div>
+                  <div id="market_time_meta" class="shiny-html-output"></div>
+                  <div id="market_time_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    시장·시기 조건은 이후 다변수 조정에서 비교 조건으로 고려할 이유가 있습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP2 market_daily의 실제 날짜로 필터합니다. turnover는 그 날짜 차트 기록 수 중 진입·재진입한 기록의 비중이며 첫 관측일은 NA입니다. 월별 값을 임의의 일별 값으로 바꾸지 않습니다.</p>
+                      <p class="source-note">시각화 ID: market_time</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>요일별 차트 변화</h3>
+                  <p class="viz-question">선택한 날짜 안에서도 요일별 교체율이 다를까?</p>
+                  <div class="shiny-plot-output html-fill-item" id="market_weekday" style="width:100%;height:270px;"></div>
+                  <div id="market_weekday_meta" class="shiny-html-output"></div>
+                  <div id="market_weekday_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    진입 요일과 시간 정보를 예측·통계 설계에서 검토하되 프로모션의 원인으로 단정하지 않습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>같은 market_daily 날짜 필터에서 turnover가 유효한 시장×날짜를 요일별로 평균합니다. 각 점의 n은 유효 시장일 수입니다. 반복 관측이므로 유의성 검정 없이 기술통계로 읽습니다.</p>
+                      <p class="source-note">시각화 ID: market_weekday</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>시장 간 곡 구성의 겹침</h3>
+                  <p class="viz-question">두 시장의 차트에 등장한 곡 집합은 얼마나 비슷한가?</p>
+                  <div class="shiny-plot-output html-fill-item" id="market_similarity" style="width:100%;height:320px;"></div>
+                  <div id="market_similarity_meta" class="shiny-html-output"></div>
+                  <div id="market_similarity_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    공유된 곡 구성은 시장 간 의존성의 단서이며 한 국가에서 다른 국가로 영향을 줬다는 증거가 아닙니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP2 market_similarity_common. 2018-04-20~2018-12-31 공통 관측 기간의 URI 집합 Jaccard = 공유 곡 수 / 합집합 곡 수입니다. 선택 시장만 표시하며 임의 날짜로 재계산하지 않습니다.</p>
+                      <p class="source-note">시각화 ID: market_similarity</p>
+                    </div>
+                  </details>
+                </section>
+                <div class="next-step">
+                  <i class="fas fa-arrow-right" role="presentation" aria-label="arrow-right icon"></i>
+                  <span>Popularity Patterns → 시장 차이를 이해한 뒤 초기 인기와 사전 성과를 살펴봅니다.</span>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="popularity" id="tab-7938-4">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 04 / DATA 1</div>
+                  <h1>Popularity Patterns</h1>
+                  <p class="page-question">곡의 출발점과 이후의 경로는 어떻게 연결될까?</p>
+                  <p class="page-summary">초기 인기와 미래 성과를 분리하고, 이전 아티스트·레이블 이력을 Input 후보로 검토합니다.</p>
+                </div>
+                <div class="filter-box">
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="pop_timing-label" for="pop_timing">초기 관측 기간</label>
+                    <div>
+                      <select id="pop_timing" class="shiny-input-select"><option value="1" selected>첫날 → 2–90일</option>
+<option value="7">첫 7일 → 8–90일</option></select>
+                      <script type="application/json" data-for="pop_timing" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="pop_metric-label" for="pop_metric">초기 인기 지표</label>
+                    <div>
+                      <select id="pop_metric" class="shiny-input-select"><option value="rank" selected>정규화 순위 · 0이 좋음</option>
+<option value="streams">국가 차트 스트리밍 · log10</option></select>
+                      <script type="application/json" data-for="pop_metric" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="pop_output-label" for="pop_output">미래 결과</label>
+                    <div>
+                      <select id="pop_output" class="shiny-input-select"><option value="future_active_days" selected>이후 고유 등장일</option>
+<option value="future_additional_markets">이후 추가 국가 수</option></select>
+                      <script type="application/json" data-for="pop_output" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="pop_artist-label" for="pop_artist">대표 아티스트 조건</label>
+                    <div>
+                      <select class="shiny-input-select form-control" id="pop_artist"><option value="all" selected>전체</option></select>
+                      <script type="application/json" data-for="pop_artist">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="pop_label-label" for="pop_label">표시 레이블 조건</label>
+                    <div>
+                      <select class="shiny-input-select form-control" id="pop_label"><option value="all" selected>전체</option></select>
+                      <script type="application/json" data-for="pop_label">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                </div>
+                <section class="research-card viz-card">
+                  <h3>초기 인기와 미래 성과</h3>
+                  <p class="viz-question">초기 순위·스트리밍과 이후 활동·추가 확산은 같은 관계를 보일까?</p>
+                  <div class="shiny-plot-output html-fill-item" id="pop_relationship" style="width:100%;height:360px;"></div>
+                  <div id="pop_relationship_meta" class="shiny-html-output"></div>
+                  <div id="pop_relationship_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    지속성과 확산의 관계가 다를 수 있어 RQ2와 RQ3를 나누고 초기 인기와 초기 확산을 함께 검토합니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP2 early_future_relations의 34,008곡 코호트에서 시점과 실제 곡 메타데이터를 필터합니다. 2차원 빈도 칸은 곡 수이며 범례에 n을 표시합니다. 미보정 관련성이고 선택된 하위집단에 대해 n·Spearman 상관을 다시 계산합니다.</p>
+                      <p class="source-note">시각화 ID: pop_relationship</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>이전 성과를 함께 볼 이유</h3>
+                  <p class="viz-question">과거 차트 곡 수가 다른 아티스트의 신규 곡은 이후 성과도 다를까?</p>
+                  <div class="shiny-plot-output html-fill-item" id="pop_history" style="width:100%;height:300px;"></div>
+                  <div id="pop_history_meta" class="shiny-html-output"></div>
+                  <div id="pop_history_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    아티스트·레이블 사전 성과는 초기 인기와 섞일 수 있습니다. 상관이나 p값만으로 제거하지 않고 CP3에서 역할을 검토합니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>동일 필터 표본을 대상 곡 이전 아티스트 관측 곡 수 구간으로 나눠 평균 미래 성과와 곡 수를 계산합니다. 이력 0은 2017년 이전 경력이 없는 신인이라는 뜻이 아닙니다. 인과 보정 결과가 아닙니다.</p>
+                      <p class="source-note">시각화 ID: pop_history</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card viz-card">
+                  <h3>인기는 하나의 경로로 움직이지 않는다</h3>
+                  <p class="viz-question">개선·악화·안정·변동의 실제 관측 사례는 어떻게 다른가?</p>
+                  <div class="filter-box">
+                    <div class="form-group shiny-input-container">
+                      <label class="control-label" id="trajectory_case-label" for="trajectory_case">실제 사례</label>
+                      <div>
+                        <select id="trajectory_case" class="shiny-input-select"><option value="observed_improvement" selected>순위 개선</option>
+<option value="observed_decline">순위 악화</option>
+<option value="observed_stability">안정</option>
+<option value="observed_volatility">변동</option></select>
+                        <script type="application/json" data-for="trajectory_case" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="shiny-plot-output html-fill-item" id="pop_trajectory" style="width:100%;height:320px;"></div>
+                  <div id="pop_trajectory_meta" class="shiny-html-output"></div>
+                  <div id="pop_trajectory_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    인기 변화량도 후보가 되지만 미래 최고 순위를 초기 입력으로 넣지 않습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>CP2가 조건을 충족한 곡에서 정한 사례 네 곡입니다. 달력 일차를 완성해 미등장일은 NA로 끊습니다. 이 패널은 위 아티스트·레이블 필터와 독립적인 사례 선택이며 전체 곡의 강제 분류가 아닙니다.</p>
+                      <p class="source-note">시각화 ID: pop_trajectory</p>
+                    </div>
+                  </details>
+                </section>
+                <section class="research-card">
+                  <h3>EDA에서 선정한 Input 후보</h3>
+                  <div class="input-grid">
+                    <p>
+                      <strong>초기 인기</strong>
+                      <br/>
+                      정규화 순위 · log 소비량 · 점유율
+                    </p>
+                    <p>
+                      <strong>초기 확산·활동</strong>
+                      <br/>
+                      초기 국가 수 · 관측일 · 순위 변화
+                    </p>
+                    <p>
+                      <strong>사전 성과</strong>
+                      <br/>
+                      아티스트·레이블의 이전 곡 수·범위·소비량
+                    </p>
+                    <p>
+                      <strong>관측 조건</strong>
+                      <br/>
+                      진입 시기·요일 · 초기 시장 구성
+                    </p>
+                  </div>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>전체 기간 최고 순위, 최종 누적일, 미래 결과와 사후 관계 변수는 기본 예측 입력에서 제외합니다. 데이터가 있다는 이유만으로 모든 변수를 자동 투입하지 않습니다.</p>
+                    </div>
+                  </details>
+                </section>
+                <div class="next-step">
+                  <i class="fas fa-arrow-right" role="presentation" aria-label="arrow-right icon"></i>
+                  <span>Longevity &amp; Expansion → 어떤 결과를 예측할지 먼저 정확히 정의합니다.</span>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="longevity" id="tab-7938-5">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 05 / DATA 1</div>
+                  <h1>Longevity &amp; Expansion</h1>
+                  <p class="page-question">‘오래 남는다’와 ‘멀리 퍼진다’를 어떻게 셀까?</p>
+                  <p class="page-summary">고유 등장일·연속 등장일, 첫날 동시 진입·이후 추가 진입을 구분하고 같은 90일 창에서 비교합니다.</p>
+                </div>
+                <div class="card bslib-card bslib-mb-spacing html-fill-item html-fill-container" data-bslib-card-init data-require-bs-caller="card()" data-require-bs-version="5">
+                  <div class="card-header bslib-gap-spacing">
+                    <ul class="nav nav-tabs shiny-tab-input card-header-tabs" id="longevity_sub" data-tabsetid="1116">
+                      <li class="active">
+                        <a href="#tab-1116-1" data-toggle="tab" data-bs-toggle="tab" data-value="definitions">성과 정의</a>
+                      </li>
+                      <li>
+                        <a href="#tab-1116-2" data-toggle="tab" data-bs-toggle="tab" data-value="country_routes">곡별 국가 경로</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="tab-content html-fill-item html-fill-container" data-tabsetid="1116">
+                    <div class="tab-pane active html-fill-item html-fill-container bslib-gap-spacing" data-value="definitions" id="tab-1116-1" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <div class="explain-diagram">
+                          <div class="diagram-head">
+                            <strong>누적 등장일과 연속 등장일</strong>
+                            <span class="diagram-badge">가상 예시 · 실제 추정치 아님</span>
+                          </div>
+                          <div class="diagram-nodes">
+                            <div class="diagram-node">가상 첫 7일
+● ● · ● ● ● ·</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">고유 등장일 = 5일
+등장한 날짜를 한 번씩</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">최대 연속 등장 = 3일
+한 시장의 끊기지 않은 구간</div>
+                          </div>
+                          <p class="diagram-caption">●는 등장, ·는 미등장입니다. 여러 시장에서 같은 날 등장해도 고유 날짜는 한 번입니다. 이 예시는 실제 곡의 결과가 아닙니다.</p>
+                        </div>
+                        <section class="research-card viz-card">
+                          <h3>같은 곡도 지속성 정의에 따라 달라진다</h3>
+                          <p class="viz-question">같은 90일 코호트에서 누적 활동과 한 시장 연속 활동의 기준은 얼마나 다른가?</p>
+                          <div class="filter-box">
+                            <div class="form-group shiny-input-container">
+                              <label class="control-label" id="duration_definition-label" for="duration_definition">표시할 지속성 정의</label>
+                              <div>
+                                <select id="duration_definition" class="shiny-input-select"><option value="both" selected>두 정의 함께</option>
+<option value="cumulative">고유 누적 등장일</option>
+<option value="continuous">한 시장 최대 연속 등장일</option></select>
+                                <script type="application/json" data-for="duration_definition" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="shiny-plot-output html-fill-item" id="longevity_threshold" style="width:100%;height:300px;"></div>
+                          <div id="longevity_threshold_meta" class="shiny-html-output"></div>
+                          <div id="longevity_threshold_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            RQ2와 예측의 활동일 Output은 이후 고유 등장일입니다. 연속 체류나 곡의 전체 생애와 혼동하지 않습니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>CP2 duration_threshold_candidates. 모든 기준에서 같은 34,008곡을 분모로 사용하며 연속 구간도 90일 끝에서 자릅니다. 기준일 h 이상 등장한 곡 비율입니다.</p>
+                              <p class="source-note">시각화 ID: longevity_threshold</p>
+                            </div>
+                          </details>
+                        </section>
+                        <div class="explain-diagram">
+                          <div class="diagram-head">
+                            <strong>첫날 동시 진입과 이후 추가 확산</strong>
+                            <span class="diagram-badge">가상 예시 · 실제 추정치 아님</span>
+                          </div>
+                          <div class="diagram-nodes">
+                            <div class="diagram-node">가상 첫날
+한국·일본 동시 진입 = M1 2개</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">첫 7일 누적
+미국 추가 = M7 3개</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">8–90일
+브라질 추가 = K7 1개</div>
+                          </div>
+                          <p class="diagram-caption">전체 90일 국가 수 4개 = 초기 7일 국가 수 3개 + 이후 추가 국가 수 1개. 최초 시장을 하나로 강제 선택하면 동시 진입 정보가 사라집니다.</p>
+                        </div>
+                        <section class="research-card viz-card">
+                          <h3>처음과 이후의 확산을 나누기</h3>
+                          <p class="viz-question">첫날·첫 주 이후에도 평균 진입 국가 수는 계속 늘어나는가?</p>
+                          <div class="filter-box">
+                            <div class="form-group shiny-input-container">
+                              <label class="control-label" id="expansion_scope-label" for="expansion_scope">시장 관측 조건</label>
+                              <div>
+                                <select id="expansion_scope" class="shiny-input-select"><option value="mean_all59" selected>전체 59시장</option>
+<option value="mean_stable55">항상 관측 55시장</option>
+<option value="mean_origin_observable">최초 관측일부터 관측 가능한 시장</option></select>
+                                <script type="application/json" data-for="expansion_scope" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="shiny-plot-output html-fill-item" id="expansion_curve" style="width:100%;height:320px;"></div>
+                          <div id="expansion_curve_meta" class="shiny-html-output"></div>
+                          <div id="expansion_curve_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            총 국가 수와 추가 국가 수를 분리하고, 첫날·첫 7일 예측에서 초기 상태를 명시해야 합니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>CP2 spread_same_cohort_sensitivity의 같은 33,004곡·같은 최초 날짜·같은 관측 창을 고정한 비교입니다. 국가 범위만 바꾸며 전체 34,008곡의 다른 곡선과 혼합하지 않습니다.</p>
+                              <p class="source-note">시각화 ID: expansion_curve</p>
+                            </div>
+                          </details>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="country_routes" id="tab-1116-2" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">지도 · 곡 비교</div>
+                    </div>
+                  </div>
+                  <script data-bslib-card-init>bslib.Card.initializeAllCards();</script>
+                </div>
+                <div class="next-step">
+                  <i class="fas fa-arrow-right" role="presentation" aria-label="arrow-right icon"></i>
+                  <span>Statistical Analysis → 정의를 고정한 뒤 다른 출발 조건을 고려해 세 질문을 비교합니다.</span>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="statistics" id="tab-7938-6">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 06 / DATA 1</div>
+                  <h1>Statistical Analysis</h1>
+                  <p class="page-question">단순한 패턴은 다른 조건을 고려해도 남을까?</p>
+                  <p class="page-summary">같은 표본의 단계별 비교로 질문을 좁힙니다. 모든 RQ는 저장된 CP3 결과이며 국가·날짜 선택으로 모형을 재적합하지 않습니다.</p>
+                </div>
+                <div class="card bslib-card bslib-mb-spacing html-fill-item html-fill-container" data-bslib-card-init data-require-bs-caller="card()" data-require-bs-version="5">
+                  <div class="card-header bslib-gap-spacing">
+                    <ul class="nav nav-tabs shiny-tab-input card-header-tabs" id="stats_sub" data-tabsetid="1618">
+                      <li class="active">
+                        <a href="#tab-1618-1" data-toggle="tab" data-bs-toggle="tab" data-value="reconstruction">Project2 재구성</a>
+                      </li>
+                      <li>
+                        <a href="#tab-1618-2" data-toggle="tab" data-bs-toggle="tab" data-value="rq1">RQ1 · 지속성과 확산</a>
+                      </li>
+                      <li>
+                        <a href="#tab-1618-3" data-toggle="tab" data-bs-toggle="tab" data-value="rq2">RQ2 · 인기와 지속성</a>
+                      </li>
+                      <li>
+                        <a href="#tab-1618-4" data-toggle="tab" data-bs-toggle="tab" data-value="rq3">RQ3 · 인기와 추가 확산</a>
+                      </li>
+                      <li>
+                        <a href="#tab-1618-5" data-toggle="tab" data-bs-toggle="tab" data-value="sensitivity">민감도와 해석</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="tab-content html-fill-item html-fill-container" data-tabsetid="1618">
+                    <div class="tab-pane active html-fill-item html-fill-container bslib-gap-spacing" data-value="reconstruction" id="tab-1618-1" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <section class="research-card viz-card">
+                          <h3>평균의 증가가 모든 곡의 확산을 뜻할까?</h3>
+                          <p class="viz-question">Project2 방식의 기간 그룹을 새 자료에서 재구성하면 무엇이 보이는가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="reconstruction" style="width:100%;height:340px;"></div>
+                          <div id="reconstruction_meta" class="shiny-html-output"></div>
+                          <div id="reconstruction_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            평균만으로 모든 장기 활동곡이 넓게 확산한다고 일반화하지 않고 초기 확산과 다른 조건을 고려한 RQ1로 이어갑니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>CP3 project2_reconstruction 중 all34008. 최초 국가 관측일부터 90일의 고유 등장일을 1–7/8–30/31–60/61–90일로 나누고 각 그룹 전체 곡을 분모로 국가 수를 요약합니다. 새 자료의 재구성이며 과거 연구의 정확한 재현은 아닙니다.</p>
+                              <p class="source-note">시각화 ID: reconstruction</p>
+                            </div>
+                          </details>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="rq1" id="tab-1618-2" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <h3>RQ1 · 오래 등장한 곡은 더 많은 국가에 진입했을까?</h3>
+                        <p>같은 90일에서 활동 7일과 30일인 곡의 기대 국가 수를 비교합니다. 오래 머문 것이 원인이라는 뜻은 아닙니다.</p>
+                        <div class="explain-diagram">
+                          <div class="diagram-head">
+                            <strong>RQ1의 초기 시장 하한</strong>
+                            <span class="diagram-badge">분석 설계</span>
+                          </div>
+                          <div class="diagram-nodes">
+                            <div class="diagram-node">첫날 이미 m0개국
+그보다 작을 수 없음</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">남은 기회 N−m0
+추가 진입 평균을 적합</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">총 기대 국가 수
+m0 + (N−m0) × p</div>
+                          </div>
+                          <p class="diagram-caption">A→A0는 단순 변수 추가가 아닌 평균 구조 개선입니다. 첫날 관측 국가 수보다 작은 불가능한 평균을 막습니다.</p>
+                        </div>
+                        <section class="research-card viz-card">
+                          <h3>단순 관계에서 조정된 관계로</h3>
+                          <p class="viz-question">어떤 조건을 고려할 때 7→30일 차이가 달라지는가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="rq1_effect" style="width:100%;height:330px;"></div>
+                          <div id="rq1_effect_meta" class="shiny-html-output"></div>
+                          <div id="rq1_effect_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            초기 확산을 평균 구조에 반영하는 변화와 이후 공변량을 추가하는 변화를 구분합니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>33,938곡의 동일 표본. A 단순 평균, A0 초기 하한, B 초기 인기·확산, C 사전 아티스트·레이블 이력, D 시장·시간 조건. 첫 표기 아티스트×최초 시장 집합 두 방향 군집 95% 구간입니다.</p>
+                              <p class="source-note">시각화 ID: rq1_effect</p>
+                            </div>
+                          </details>
+                        </section>
+                        <section class="research-card viz-card">
+                          <h3>활동일별 조정 곡선</h3>
+                          <p class="viz-question">선택한 조정 단계에서 기대 국가 수는 어떻게 달라지는가?</p>
+                          <div class="filter-box">
+                            <div class="form-group shiny-input-container">
+                              <label class="control-label" id="rq1_stage-label" for="rq1_stage">저장된 조정 모형</label>
+                              <div>
+                                <select id="rq1_stage" class="shiny-input-select"><option value="A">A 단순 평균 관계</option>
+<option value="A0">A0 초기 시장 하한 반영</option>
+<option value="B">B 초기 인기·확산</option>
+<option value="C">C + 아티스트·레이블 이력</option>
+<option value="D" selected>D + 시장·시간 조건</option></select>
+                                <script type="application/json" data-for="rq1_stage" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="shiny-plot-output html-fill-item" id="rq1_curve" style="width:100%;height:300px;"></div>
+                          <div id="rq1_curve_meta" class="shiny-html-output"></div>
+                          <div id="rq1_curve_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            같은 90일에서 측정한 두 결과의 연관성이므로 방향·인과효과를 주장하지 않습니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>CP3 adjusted_curves의 해당 모형 곡선과 95% 구간을 조회합니다. 표본 33,938곡·59시장·첫날 입력 조건은 고정이며 국가별 재추정 결과가 아닙니다.</p>
+                              <p class="source-note">시각화 ID: rq1_curve</p>
+                            </div>
+                          </details>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="rq2" id="tab-1618-3" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <h3>RQ2 · 초기 인기가 좋은 곡은 이후에도 오래 등장할까?</h3>
+                        <p>첫날 또는 첫 7일의 상대 순위와 이후 고유 등장일을 비교합니다. 0.8→0.2는 상대적으로 나쁜 순위에서 좋은 순위로 바꾼 대조입니다.</p>
+                        <div class="filter-box">
+                          <div class="form-group shiny-input-container">
+                            <label class="control-label" id="rq2_timing-label" for="rq2_timing">초기 정보 → 미래 결과</label>
+                            <div>
+                              <select id="rq2_timing" class="shiny-input-select"><option value="1" selected>첫날 → 2–90일</option>
+<option value="7">첫 7일 → 8–90일</option></select>
+                              <script type="application/json" data-for="rq2_timing" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                            </div>
+                          </div>
+                        </div>
+                        <section class="research-card viz-card">
+                          <h3>초기 상대 순위와 미래 활동일</h3>
+                          <p class="viz-question">좋은 초기 순위는 이후의 지속성과 어떤 관계인가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="rq2_curve" style="width:100%;height:330px;"></div>
+                          <div id="rq2_curve_meta" class="shiny-html-output"></div>
+                          <div id="rq2_curve_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            초기 인기는 후속 지속성의 후보 정보입니다. 첫날/첫 7일의 계수 크기를 예측 성능 차이로 해석하지 않습니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>공통 33,938곡, D 모형의 CP3 조정 곡선. 초기 창과 미래 창을 분리하며 미래 등장일 상한 89일/83일을 반영합니다.</p>
+                              <p class="source-note">시각화 ID: rq2_curve</p>
+                            </div>
+                          </details>
+                        </section>
+                        <section class="research-card viz-card">
+                          <h3>사전 성과와 시장·시간을 고려하면?</h3>
+                          <p class="viz-question">순위 0.8→0.2 대조가 보정 단계에 따라 어떻게 달라지는가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="rq2_effect" style="width:100%;height:290px;"></div>
+                          <div id="rq2_effect_meta" class="shiny-html-output"></div>
+                          <div id="rq2_effect_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            미래 활동일을 예측할 때 초기 인기와 사전 이력·시장 조건을 함께 검토합니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>B→C→D 동일 표본·동일 미래 결과의 저장된 표준화 차이와 두 방향 군집 구간입니다. 시점 필터는 해당 설계만 조회합니다.</p>
+                              <p class="source-note">시각화 ID: rq2_effect</p>
+                            </div>
+                          </details>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="rq3" id="tab-1618-4" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <h3>RQ3 · 초기 인기가 좋은 곡은 이후 새 국가에도 진입할까?</h3>
+                        <p>지속성과 추가 확산은 다른 결과입니다. 이미 진입한 초기 국가를 제외한 미래 신규 진입을 셉니다.</p>
+                        <div class="explain-diagram">
+                          <div class="diagram-head">
+                            <strong>RQ3의 2단계 모형</strong>
+                            <span class="diagram-badge">분석 설계</span>
+                          </div>
+                          <div class="diagram-nodes">
+                            <div class="diagram-node">① 새 국가 진입 여부
+P(K &gt; 0 | 초기 정보)</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">② 진입한 곡의 규모
+E(K | K &gt; 0, 초기 정보)</div>
+                            <span class="diagram-arrow">→</span>
+                            <div class="diagram-node">③ 결합한 기대 추가 국가 수
+발생 확률 × 양성 규모</div>
+                          </div>
+                          <p class="diagram-caption">남은 국가 기회의 상한을 반영합니다. 진입하지 않은 0과 진입한 곡의 규모를 구분해 연결합니다.</p>
+                        </div>
+                        <div class="filter-box">
+                          <div class="form-group shiny-input-container">
+                            <label class="control-label" id="rq3_timing-label" for="rq3_timing">초기 정보 → 미래 결과</label>
+                            <div>
+                              <select id="rq3_timing" class="shiny-input-select"><option value="1" selected>첫날 → 2–90일</option>
+<option value="7">첫 7일 → 8–90일</option></select>
+                              <script type="application/json" data-for="rq3_timing" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                            </div>
+                          </div>
+                        </div>
+                        <section class="research-card viz-card">
+                          <h3>기대 추가 국가 수</h3>
+                          <p class="viz-question">좋은 초기 순위는 미래 신규 진입 규모와 어떤 관계인가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="rq3_curve" style="width:100%;height:310px;"></div>
+                          <div id="rq3_curve_meta" class="shiny-html-output"></div>
+                          <div id="rq3_curve_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            RQ2의 활동일 관계가 추가 확산에서도 그대로 나타나는지 별도로 확인해야 합니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>CP3 D 모형의 2단계 결합 기대값입니다. 같은 33,938곡의 초기 이후 추가 국가 수이며 첫날 국가 수를 결과에서 분리합니다.</p>
+                              <p class="source-note">시각화 ID: rq3_curve</p>
+                            </div>
+                          </details>
+                        </section>
+                        <section class="research-card viz-card">
+                          <h3>새 국가에 하나라도 진입할 확률</h3>
+                          <p class="viz-question">추가 확산의 발생 가능성은 순위와 어떻게 연결되는가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="rq3_probability" style="width:100%;height:280px;"></div>
+                          <div id="rq3_probability_meta" class="shiny-html-output"></div>
+                          <div id="rq3_probability_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            추가 진입 발생과 진입했을 때의 규모는 하나의 지표로 대체할 수 없습니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>RQ3 D 모형의 any 성분. 세로축은 신규 국가 진입 확률(%)이며 곡 수 차이와 단위를 구분합니다.</p>
+                              <p class="source-note">시각화 ID: rq3_probability</p>
+                            </div>
+                          </details>
+                        </section>
+                        <section class="research-card viz-card">
+                          <h3>과거 성과를 더 넓게 고려하면?</h3>
+                          <p class="viz-question">기본 모형의 음의 관계가 사전 성과 정의에도 안정적인가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="rq3_extended" style="width:100%;height:240px;"></div>
+                          <div id="rq3_extended_meta" class="shiny-html-output"></div>
+                          <div id="rq3_extended_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            확장 후 구간이 0을 포함하므로 초기 인기가 확산을 방해한다는 일반적 결론을 채택하지 않습니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>첫날 설계로 고정. 기본 D와 expanded_past D를 같은 33,938곡에서 비교합니다. 과거 아티스트 진출 국가와 레이블 소비량을 추가합니다. 위 첫 7일 선택과 독립적인 첫날 민감도입니다.</p>
+                              <p class="source-note">시각화 ID: rq3_extended</p>
+                            </div>
+                          </details>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="sensitivity" id="tab-1618-5" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <div class="filter-box">
+                          <div class="form-group shiny-input-container">
+                            <label class="control-label" id="sensitivity_rq-label" for="sensitivity_rq">연구 질문</label>
+                            <div>
+                              <select id="sensitivity_rq" class="shiny-input-select"><option value="RQ1" selected>RQ1</option>
+<option value="RQ2">RQ2</option>
+<option value="RQ3">RQ3</option></select>
+                              <script type="application/json" data-for="sensitivity_rq" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                            </div>
+                          </div>
+                          <div class="form-group shiny-input-container">
+                            <label class="control-label" id="sensitivity_conditions-label" for="sensitivity_conditions">실제로 적합한 조건</label>
+                            <div>
+                              <select id="sensitivity_conditions" class="shiny-input-select" multiple="multiple"></select>
+                              <script type="application/json" data-for="sensitivity_conditions">{"plugins":["selectize-plugin-a11y"]}</script>
+                            </div>
+                          </div>
+                        </div>
+                        <section class="research-card viz-card">
+                          <h3>분석 조건에 따른 결과의 범위</h3>
+                          <p class="viz-question">시장 범위·관측 경계·사전 성과를 바꾸면 관계는 얼마나 달라지는가?</p>
+                          <div class="shiny-plot-output html-fill-item" id="sensitivity" style="width:100%;height:360px;"></div>
+                          <div id="sensitivity_meta" class="shiny-html-output"></div>
+                          <div id="sensitivity_finding" class="shiny-html-output"></div>
+                          <p class="implication">
+                            <strong>연구 연결 · </strong>
+                            주 분석의 방향만 고르는 대신 결과가 민감한 조건과 남은 한계를 함께 보고합니다.
+                          </p>
+                          <details class="methodology">
+                            <summary>Methodology · 데이터와 해석</summary>
+                            <div>
+                              <p>CP3 model_effects의 각 RQ 첫날 D 모형에서 실제로 적합한 시나리오만 선택합니다. 시나리오에 따라 시장 집합과 곡 집단이 달라지므로 모두 같은 효과로 볼 수 없습니다.</p>
+                              <p class="source-note">시각화 ID: sensitivity</p>
+                            </div>
+                          </details>
+                        </section>
+                        <div class="datatables html-widget html-widget-output shiny-report-size html-fill-item" id="sensitivity_table" style="width:100%;height:auto;"></div>
+                        <details class="methodology">
+                          <summary>Methodology · 데이터와 해석</summary>
+                          <div>
+                            <p>구간은 첫 표기 아티스트와 정확한 최초 시장 집합의 군집 가정에 조건부입니다. 공동 참여·중첩 시장·공통 시간 충격을 완전히 해결하지 않았습니다. 상세 공선성·모형 진단은 Advanced Explorer에서 확인합니다.</p>
+                          </div>
+                        </details>
+                      </div>
+                    </div>
+                  </div>
+                  <script data-bslib-card-init>bslib.Card.initializeAllCards();</script>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="prediction" id="tab-7938-7">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 07 / DATA 1</div>
+                  <h1>Prediction</h1>
+                  <p class="page-question">초기에 알 수 있는 정보로 무엇을 예측할 수 있을까?</p>
+                  <p class="page-summary">EDA의 후보 변수와 RQ의 시점 분리를 예측 설계로 연결합니다. 학습한 분류 기준모형과 아직 학습하지 않은 개수·일수 목표를 구분합니다.</p>
+                </div>
+                <div class="kpi-grid">
+                  <div class="kpi-card">
+                    <span class="kpi-label">학습 집단</span>
+                    <strong>12,865곡</strong>
+                    <span class="kpi-note">2017.01.02–10.03</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">별도 검증 집단</span>
+                    <strong>4,519곡</strong>
+                    <span class="kpi-note">2018.01.01–04.02</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">미사용 테스트 집단</span>
+                    <strong>4,952곡</strong>
+                    <span class="kpi-note">2018.07.01–10.03</span>
+                  </div>
+                </div>
+                <div class="explain-diagram">
+                  <div class="diagram-head">
+                    <strong>첫날과 첫 7일: 입력과 정답을 어디서 나누나?</strong>
+                    <span class="diagram-badge">설계 도식</span>
+                  </div>
+                  <div class="design-legend">
+                    <span>초록 = 입력</span>
+                    <span>파랑 = 미래 정답</span>
+                    <span>회색 = 입력에서 제외</span>
+                  </div>
+                  <div class="design-row">
+                    <strong>Day 1 Native</strong>
+                    <div class="design-bar">
+                      <span class="input-day">1</span>
+                      <span class="future-day">2–90일</span>
+                    </div>
+                  </div>
+                  <div class="design-row">
+                    <strong>Day 7 Native</strong>
+                    <div class="design-bar">
+                      <span class="input-week">1–7일</span>
+                      <span class="future-day">8–90일</span>
+                    </div>
+                  </div>
+                  <div class="design-row">
+                    <strong>Day 1 Common</strong>
+                    <div class="design-bar">
+                      <span class="input-day">1</span>
+                      <span class="excluded-days">2–7일 미사용</span>
+                      <span class="future-day">8–90일</span>
+                    </div>
+                  </div>
+                  <div class="design-row">
+                    <strong>Day 7 Common</strong>
+                    <div class="design-bar">
+                      <span class="input-week">1–7일</span>
+                      <span class="future-day">8–90일</span>
+                    </div>
+                  </div>
+                  <p class="diagram-caption">Common은 정답 기간을 8–90일로 통일합니다. 첫날 모형에는 M7·첫 주 등장일·59−M7을 입력, offset, 가중치, 예측 상한으로 넣지 않습니다. 첫날에 알려진 상한은 59−M1입니다.</p>
+                </div>
+                <div class="filter-box">
+                  <div class="form-group shiny-input-container">
+                    <label class="control-label" id="prediction_design-label" for="prediction_design">예측 설계의 정의 조회</label>
+                    <div>
+                      <select id="prediction_design" class="shiny-input-select"><option value="day1_common" selected>day1_common</option>
+<option value="day1_native">day1_native</option>
+<option value="day7_common">day7_common</option>
+<option value="day7_native">day7_native</option></select>
+                      <script type="application/json" data-for="prediction_design" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                    </div>
+                  </div>
+                </div>
+                <div id="prediction_design_info" class="shiny-html-output"></div>
+                <section class="research-card">
+                  <h3>Input과 Output의 연결</h3>
+                  <div class="input-grid">
+                    <p>
+                      <strong>Input</strong>
+                      <br/>
+                      초기 상대 순위·소비량·초기 국가 수·사전 이력·시장/시간 조건
+                    </p>
+                    <p>
+                      <strong>Output 1</strong>
+                      <br/>
+                      초기 이후 처음 진입한 추가 국가 수와 신규 진입 여부
+                    </p>
+                    <p>
+                      <strong>Output 2</strong>
+                      <br/>
+                      초기 이후 어느 국가든 차트에 등장한 고유 날짜 수
+                    </p>
+                  </div>
+                  <p class="muted">총 90일 성과와 초기 이후 미래 성과를 분리합니다. 실제 M7을 첫날 예측값에 더해 총 성과를 만든다고 주장하지 않습니다.</p>
+                </section>
+                <div class="explain-diagram">
+                  <div class="diagram-head">
+                    <strong>시간순 분할과 Purge</strong>
+                    <span class="diagram-badge">실제 CP4 분할</span>
+                  </div>
+                  <div class="purge-track">
+                    <span class="train">Train
+2017.01.02–10.03</span>
+                    <span class="purge">Purge
+10.04–12.31</span>
+                    <span class="validation">Validation
+2018.01.01–04.02</span>
+                    <span class="purge">Purge
+04.03–06.30</span>
+                    <span class="test">Test
+07.01–10.03</span>
+                  </div>
+                  <p class="diagram-caption">학습곡의 90일 결과가 다음 평가의 시작 전에 끝나도록 간격을 둡니다. 제목+아티스트 URI가 같은 후보군은 가장 이른 분할에만 남깁니다. 동일 녹음으로 확정 병합한 것은 아닙니다.</p>
+                </div>
+                <div class="datatables html-widget html-widget-output shiny-report-size html-fill-item" id="prediction_splits" style="width:100%;height:auto;"></div>
+                <section class="research-card viz-card">
+                  <h3>실제로 학습한 분류 기준모형의 검증 AUC</h3>
+                  <p class="viz-question">첫 주 활동일은 같은 미래 8–90일 신규 진입 여부에 추가 정보를 주는가?</p>
+                  <div class="shiny-plot-output html-fill-item" id="prediction_validation" style="width:100%;height:330px;"></div>
+                  <div id="prediction_validation_meta" class="shiny-html-output"></div>
+                  <div id="prediction_validation_finding" class="shiny-html-output"></div>
+                  <p class="implication">
+                    <strong>연구 연결 · </strong>
+                    첫 주 추가 정보의 유용성을 확인하는 기준모형입니다. 실제 추가 국가 수·후속 일수의 최종 예측 성능을 뜻하지 않습니다.
+                  </p>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>기존 build_auc.R에서 train 전체에 적합한 릿지 로지스틱 4개를 시간상 이후 validation 4,519곡에 평가한 저장 AUC입니다. 결측 대체·척도는 train만 사용했습니다. 테스트는 사용하지 않았고 튜닝 결과로 제시하지 않습니다. 첫날 A에는 첫 주 정보가 없습니다.</p>
+                      <p class="source-note">시각화 ID: prediction_validation</p>
+                    </div>
+                  </details>
+                </section>
+                <div class="datatables html-widget html-widget-output shiny-report-size html-fill-item" id="prediction_metrics" style="width:100%;height:auto;"></div>
+                <section class="research-card">
+                  <h3>학습·연결 상태</h3>
+                  <div class="model-status-grid">
+                    <div>
+                      <span class="status-chip complete">학습·검증 지표 있음</span>
+                      <h4>신규 진입 여부 분류</h4>
+                      <p>A–D 릿지 로지스틱의 검증 AUC와 학습 OOF ROC 저장 결과를 연결했습니다.</p>
+                    </div>
+                    <div>
+                      <span class="status-chip pending">아직 학습하지 않음</span>
+                      <h4>추가 국가 수 · 후속 등장일</h4>
+                      <p>Input·Output·분할 데이터는 준비되어 있습니다. 성능이나 개별 곡 예측값을 생성하지 않습니다.</p>
+                    </div>
+                  </div>
+                  <div class="insight caution">
+                    <span class="insight-label">해석의 범위</span>
+                    <p>현재 저장 결과에는 새 곡을 예측할 모델 계수·전처리 객체가 배포되어 있지 않습니다. 앱은 검증 지표를 조회하며 임의 곡의 예측값을 만들지 않습니다.</p>
+                  </div>
+                  <details class="methodology">
+                    <summary>Methodology · 데이터와 해석</summary>
+                    <div>
+                      <p>기존 학습 집단의 아티스트 5겹 CV는 시간순·purge CV가 아닙니다. 이전 시점 예측에 미래 곡이 학습될 수 있어 미래 일반화의 근거로 쓰지 않습니다. 이 결과는 Advanced Explorer에 한계를 명시해 보존했습니다.</p>
+                    </div>
+                  </details>
+                </section>
+                <div class="next-step">
+                  <i class="fas fa-arrow-right" role="presentation" aria-label="arrow-right icon"></i>
+                  <span>Advanced Explorer → 원래 분석과 추가 경로, 진단을 필요에 따라 확인합니다.</span>
+                </div>
+              </div>
+              <div class="tab-pane" data-value="advanced" id="tab-7938-8">
+                <div class="page-intro">
+                  <div class="chapter">CHAPTER 08 / DATA 1</div>
+                  <h1>Advanced Explorer</h1>
+                  <p class="page-question">핵심 이야기 뒤의 근거를 더 깊게 탐색하기</p>
+                  <p class="page-summary">모든 원래 시각화와 추가 탐색을 보존했습니다. 정적 아카이브의 결과는 다른 패널 필터가 적용된 하위집단 결론이 아닙니다.</p>
+                </div>
+                <div class="card bslib-card bslib-mb-spacing html-fill-item html-fill-container" data-bslib-card-init data-require-bs-caller="card()" data-require-bs-version="5">
+                  <div class="card-header bslib-gap-spacing">
+                    <ul class="nav nav-tabs shiny-tab-input card-header-tabs" id="advanced_sub" data-tabsetid="6955">
+                      <li class="active">
+                        <a href="#tab-6955-1" data-toggle="tab" data-bs-toggle="tab" data-value="archive">원래 그림 90개</a>
+                      </li>
+                      <li>
+                        <a href="#tab-6955-2" data-toggle="tab" data-bs-toggle="tab" data-value="moona">문아의 추가 탐색</a>
+                      </li>
+                      <li>
+                        <a href="#tab-6955-3" data-toggle="tab" data-bs-toggle="tab" data-value="diagnostics">순위·진단·공선성</a>
+                      </li>
+                      <li>
+                        <a href="#tab-6955-4" data-toggle="tab" data-bs-toggle="tab" data-value="provenance">방법·출처</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="tab-content html-fill-item html-fill-container" data-tabsetid="6955">
+                    <div class="tab-pane active html-fill-item html-fill-container bslib-gap-spacing" data-value="archive" id="tab-6955-1" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <section class="research-card">
+                          <h3>Checkpoint 1–3 시각화 아카이브</h3>
+                          <div class="filter-box">
+                            <div class="form-group shiny-input-container">
+                              <label class="control-label" id="eda_section-label" for="eda_section">분석 영역</label>
+                              <div>
+                                <select id="eda_section" class="shiny-input-select"><option value="데이터 품질" selected>데이터 품질</option>
+<option value="EDA">EDA</option>
+<option value="국가·시장">국가·시장</option>
+<option value="시간">시간</option>
+<option value="곡·순위">곡·순위</option>
+<option value="아티스트·레이블">아티스트·레이블</option>
+<option value="지속성">지속성</option>
+<option value="확산">확산</option>
+<option value="추가 품질">추가 품질</option>
+<option value="관계">관계</option>
+<option value="통계 분석">통계 분석</option></select>
+                                <script type="application/json" data-for="eda_section" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                              </div>
+                            </div>
+                            <div class="form-group shiny-input-container">
+                              <label class="control-label" id="eda_plot-label" for="eda_plot">원래 그림</label>
+                              <div>
+                                <select id="eda_plot" class="shiny-input-select"></select>
+                                <script type="application/json" data-for="eda_plot" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                              </div>
+                            </div>
+                          </div>
+                          <div id="eda_info" class="shiny-html-output"></div>
+                          <div id="eda_image" class="shiny-html-output"></div>
+                          <a aria-disabled="true" class="btn btn-default shiny-download-link disabled" download href="" id="eda_download" tabindex="-1" target="_blank">
+                            <i class="fas fa-download" role="presentation" aria-label="download icon"></i>
+                            원래 PNG 받기
+                          </a>
+                          <p class="muted">원본 PNG는 기존 색상과 원래 해석을 보존합니다. 메인 시각화는 다크 테마로 다시 구성했습니다.</p>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="moona" id="tab-6955-2" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <div class="insight caution">
+                          <span class="insight-label">해석의 범위</span>
+                          <p>아래 탐색과 기존 AUC CV는 보조 분석입니다. AUC의 아티스트 5겹 분할은 시간순·purge CV가 아니므로 미래 예측 성능으로 해석하지 않습니다.</p>
+                        </div>
+                        추가 탐색
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="diagnostics" id="tab-6955-3" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        <section class="research-card">
+                          <h3>세부 근거 표 조회</h3>
+                          <div class="filter-box">
+                            <div class="form-group shiny-input-container">
+                              <label class="control-label" id="advanced_table-label" for="advanced_table">집계 테이블</label>
+                              <div>
+                                <select id="advanced_table" class="shiny-input-select"><option value="cp2__artist_summary" selected>아티스트 성과 순위</option>
+<option value="cp2__label_summary">레이블 성과 순위</option>
+<option value="cp3__model_diagnostics">모형 진단</option>
+<option value="cp3__design_vif">VIF</option>
+<option value="cp3__candidate_input_correlations">후보 입력 상관</option>
+<option value="cp2__artist_prior_relationship">과거 성과 관계</option>
+<option value="cp3__release_track_inversion">발매일 역전</option>
+<option value="cp2__quality_cumulative_by_market">누적 변수 불일치</option></select>
+                                <script type="application/json" data-for="advanced_table" data-nonempty="">{"plugins":["selectize-plugin-a11y"]}</script>
+                              </div>
+                            </div>
+                          </div>
+                          <div id="advanced_table_meta" class="shiny-html-output"></div>
+                          <div class="datatables html-widget html-widget-output shiny-report-size html-fill-item" id="advanced_table_view" style="width:100%;height:auto;"></div>
+                          <a aria-disabled="true" class="btn btn-default shiny-download-link disabled" download href="" id="advanced_table_csv" tabindex="-1" target="_blank">
+                            <i class="fas fa-download" role="presentation" aria-label="download icon"></i>
+                            선택한 집계 CSV 받기
+                          </a>
+                        </section>
+                      </div>
+                    </div>
+                    <div class="tab-pane html-fill-item html-fill-container bslib-gap-spacing" data-value="provenance" id="tab-6955-4" style="gap:0;padding:0;">
+                      <div class="card-body bslib-gap-spacing html-fill-item html-fill-container" style="margin-top:auto;margin-bottom:auto;flex:1 1 auto;">
+                        분석 기준
+                        <section class="research-card">
+                          <h3>원천과 필터 범위</h3>
+                          <div class="datatables html-widget html-widget-output shiny-report-size html-fill-item" id="source_catalog" style="width:100%;height:auto;"></div>
+                          <p>사용자 Data1의 CP1–CP4 집계를 읽습니다. 문아의 지도·경로·곡 비교·유형 분류 표현 방식은 Data1 정의로 연결했습니다. 문아의 신곡 12,788곡 추정치를 본인 RQ 결과로 쓰지 않습니다.</p>
+                        </section>
+                      </div>
+                    </div>
+                  </div>
+                  <script data-bslib-card-init>bslib.Card.initializeAllCards();</script>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="research-footer">
+            <span>PRISM / DATA 1</span>
+            <span>관측된 관련성 · 국가 차트 진입은 국적 기준 해외 진출과 다릅니다.</span>
+          </div>
+        </div>
+      </main>
+    </div>
+    <aside id="research_sidebar" class="sidebar bslib-sidebar-input" hidden data-resizable>
+      <div class="sidebar-content bslib-gap-spacing">
+        <div class="sidebar-intro">
+          <span class="eyebrow">SPOTIFY CHARTS</span>
+          <h4>
+            From observation
+            <br/>
+            to research.
+          </h4>
+          <p>2017–2018 / 59개 시장</p>
+        </div>
+        <div class="story-nav">
+          <a class="action-button action-link story-nav-item active" data-section="overview" href="#" id="nav_overview"><span class="action-label"><i class="far fa-compass" role="presentation" aria-label="compass icon"></i>
+              <span>
+                <strong>Overview</strong>
+                <small>연구의 출발점</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="quality" href="#" id="nav_quality"><span class="action-label"><i class="fas fa-database" role="presentation" aria-label="database icon"></i>
+              <span>
+                <strong>Data Quality</strong>
+                <small>데이터를 믿기 위한 점검</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="market" href="#" id="nav_market"><span class="action-label"><i class="fas fa-globe" role="presentation" aria-label="globe icon"></i>
+              <span>
+                <strong>Market &amp; Time</strong>
+                <small>시장의 크기와 시간</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="popularity" href="#" id="nav_popularity"><span class="action-label"><i class="fas fa-chart-line" role="presentation" aria-label="chart-line icon"></i>
+              <span>
+                <strong>Popularity Patterns</strong>
+                <small>초기 인기와 과거 성과</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="longevity" href="#" id="nav_longevity"><span class="action-label"><i class="fas fa-route" role="presentation" aria-label="route icon"></i>
+              <span>
+                <strong>Longevity &amp; Expansion</strong>
+                <small>지속성과 확산의 정의</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="statistics" href="#" id="nav_statistics"><span class="action-label"><i class="fas fa-sliders" role="presentation" aria-label="sliders icon"></i>
+              <span>
+                <strong>Statistical Analysis</strong>
+                <small>세 연구 질문의 검증</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="prediction" href="#" id="nav_prediction"><span class="action-label"><i class="fas fa-bullseye" role="presentation" aria-label="bullseye icon"></i>
+              <span>
+                <strong>Prediction</strong>
+                <small>분석에서 예측 설계로</small>
+              </span></span></a>
+          <a class="action-button action-link story-nav-item " data-section="advanced" href="#" id="nav_advanced"><span class="action-label"><i class="fas fa-magnifying-glass" role="presentation" aria-label="magnifying-glass icon"></i>
+              <span>
+                <strong>Advanced Explorer</strong>
+                <small>상세 분석과 지도 탐색</small>
+              </span></span></a>
+        </div>
+        <div class="sidebar-foot">
+          <span class="status-dot"></span>
+          <span>Frozen Data1 · CP1–CP4</span>
+          <small>국가·지역 차트의 관측된 관련성</small>
+        </div>
+      </div>
+    </aside>
+    <button class="collapse-toggle" type="button" title="Toggle sidebar" aria-expanded="true" aria-controls="research_sidebar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="bi bi-chevron-left collapse-icon" style="fill:currentColor;" aria-hidden="true" role="img" ><path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"></path></svg></button>
+    <script data-bslib-sidebar-init>bslib.Sidebar.initCollapsibleAll()</script>
+  </div>
+</body>

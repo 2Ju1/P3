@@ -1,0 +1,21 @@
+{
+  "cp_files_checked": 747,
+  "cp_missing": [],
+  "cp_stat_changes": [
+    {
+      "path": "data1/checkpoint4/shiny_data/cp2__first_peak_bins.rds",
+      "size_changed": false,
+      "mtime_ns_delta": 39
+    }
+  ],
+  "original_backups": 8,
+  "original_backups_hashes_match": true,
+  "all_app_file_count": 244,
+  "all_app_bytes": 36481309,
+  "deployment_file_count": 211,
+  "deployment_bytes": 34793263,
+  "limit_bytes": 1000000000,
+  "deployment_under_1gb": true,
+  "critical_hashes_checked": 17,
+  "critical_hashes_match": true
+}

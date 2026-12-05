@@ -1,0 +1,169 @@
+
+Attaching package: ‘DT’
+
+The following objects are masked from ‘package:shiny’:
+
+    dataTableOutput, renderDataTable
+
+
+Attaching package: ‘bslib’
+
+The following object is masked from ‘package:utils’:
+
+    page
+
+PASS Nine chapters distinguish exploration, analysis and conclusions 
+PASS Data1 primary cohort retained 
+PASS All 90 original CP1-3 figures preserved 
+PASS Preserved map and explorer output IDs actually present in rendered UI 
+PASS Navigation follows research questions rather than author names 
+PASS Additional analyses integrated into popularity, expansion and prediction chapters 
+PASS Reader-facing UI uses analysis purposes rather than internal milestones 
+PASS All prediction design options have explanatory labels 
+PASS Full research dashboard is the default UI 
+PASS EDA, analysis and research claims have distinct navigation groups 
+PASS All three RQs preserve their primary evidence 
+PASS Secondary charts preserved as expandable evidence 
+PASS Speaker-only explanations removed from audience UI 
+PASS Country selector exposes removal, clearing and defaults 
+PASS All 93 frozen source tables addressable 
+PASS 59/55/32 market scope calculated from observed calendars 
+PASS global excluded from country scopes 
+PASS All national markets have display labels 
+PASS RQ1 original effect preserved 
+PASS RQ2 original effect preserved 
+PASS RQ3 expanded-past uncertainty preserved 
+PASS All 34,008 future expansion outcomes match first-country entry rows 
+PASS Route denominator and probability bounds 
+PASS No song repeated in preserved pairs 
+PASS Preserved pairs match artist 
+PASS Preserved pairs match first country 
+PASS Preserved pair stream ratio 
+PASS Preserved type criteria 
+PASS Original chronological split counts 
+PASS Purge separates complete outcome windows from next evaluation 
+PASS Day-1 baseline excludes week-one future information 
+PASS Legacy baseline never evaluated test 
+PASS Actual cached chronological validation metrics 
+PASS Validation AUC displayed matches stored result 
+PASS Native/Common target lengths reflect actual definitions 
+PASS Both Common designs share days 8-90 
+PASS Date filter uses daily source exactly 
+PASS Reversed dates produce empty selection 
+PASS Out-of-range date selection handled 
+PASS Unknown artist yields empty selection 
+PASS Both initial windows retain primary EDA cohort 
+PASS Future activity bounds respect timing 
+PASS No negative expansion 
+PASS Lazy table cache bounded at eight tables 
+PASS Rendered quality_calendar 
+PASS Rendered quality_flags 
+PASS Rendered market_rank 
+PASS Rendered market_streams 
+PASS Rendered market_time 
+PASS Rendered market_weekday 
+PASS Rendered market_similarity 
+PASS Rendered pop_relationship 
+PASS Rendered pop_history 
+PASS Rendered pop_trajectory 
+PASS Rendered longevity_threshold 
+PASS Rendered expansion_curve 
+PASS Rendered reconstruction 
+PASS Rendered rq1_effect 
+PASS Rendered rq1_curve 
+PASS Rendered rq2_curve 
+PASS Rendered rq2_effect 
+PASS Rendered rq3_curve 
+PASS Rendered rq3_probability 
+PASS Rendered rq3_extended 
+PASS Rendered sensitivity 
+PASS Rendered sensitivity_table 
+PASS Rendered prediction_design_info 
+PASS Rendered prediction_splits 
+PASS Rendered prediction_validation 
+PASS Rendered prediction_metrics 
+PASS Rendered advanced_table_meta 
+PASS Rendered advanced_table_view 
+PASS Rendered source_catalog 
+PASS Rendered eda_info 
+PASS Rendered eda_image 
+PASS Rendered song_map 
+PASS Rendered song_curve 
+PASS Rendered route_world 
+PASS Rendered route_europe 
+PASS Rendered route_table 
+PASS Rendered pairs 
+PASS Rendered pair_map_a 
+PASS Rendered pair_map_b 
+PASS Rendered pair_curve 
+PASS Rendered underdog 
+PASS Rendered quiet 
+PASS Rendered quiet_table 
+PASS Rendered type_rates 
+PASS Rendered type_songs 
+PASS Rendered type_map 
+PASS Rendered auc_info 
+PASS Rendered auc_plot 
+PASS Rendered auc_roc 
+PASS Rendered auc_table 
+PASS Rendered auc_gain 
+PASS Metadata and finding quality_calendar 
+PASS Metadata and finding quality_flags 
+PASS Metadata and finding market_rank 
+PASS Metadata and finding market_streams 
+PASS Metadata and finding market_time 
+PASS Metadata and finding market_weekday 
+PASS Metadata and finding market_similarity 
+PASS Metadata and finding pop_relationship 
+PASS Metadata and finding pop_history 
+PASS Metadata and finding pop_trajectory 
+PASS Metadata and finding small_start 
+PASS Metadata and finding early_spread 
+PASS Metadata and finding longevity_threshold 
+PASS Metadata and finding expansion_curve 
+PASS Metadata and finding reconstruction 
+PASS Metadata and finding rq1_effect 
+PASS Metadata and finding rq1_curve 
+PASS Metadata and finding rq2_curve 
+PASS Metadata and finding rq2_effect 
+PASS Metadata and finding rq3_curve 
+PASS Metadata and finding rq3_probability 
+PASS Metadata and finding rq3_extended 
+PASS Metadata and finding sensitivity 
+PASS Metadata and finding prediction_validation 
+PASS Daily filter changes data and denominator 
+PASS Date filter does not falsely alter fixed rank aggregates 
+PASS Scope intersects actual market support 
+PASS Changed market filter market_rank 
+PASS Changed market filter market_time 
+PASS Changed market filter market_weekday 
+PASS Changed market filter market_similarity 
+PASS Popularity timing and metric update actual rows 
+PASS Changed popularity pop_relationship 
+PASS Changed popularity pop_history 
+PASS Artist filter applies to genuine matching songs 
+PASS Artist and label intersection 
+PASS Empty artist condition has no fabricated rows 
+PASS Empty plot returns user-facing validation instead of broken render 
+PASS Alternate design rq1_curve 
+PASS Alternate design rq2_curve 
+PASS Alternate design rq2_effect 
+PASS Alternate design rq3_curve 
+PASS Alternate design rq3_probability 
+PASS Alternate design longevity_threshold 
+PASS Alternate design expansion_curve 
+PASS Alternate design prediction_design_info 
+PASS Alternate design advanced_table_view 
+PASS RQ3 sensitivity selects actual matching scenarios 
+PASS Unsupported sensitivity yields no invented model 
+PASS Pre-start country dates distinguished from song absence 
+PASS Ten unobserved Vietnamese dates form a labelled gap rather than zero chart rows 
+PASS Clearing countries does not fall back to all countries 
+PASS Cleared country chart gives explicit selection guidance 
+PASS NULL country selection remains empty 
+PASS Adding selected countries restores only the exact chosen market days 
+PASS Extreme valid type criteria yield explicit empty group 
+PASS Empty type map handled 
+PASS Unknown route origin handled without fake route 
+PASS Common day-1 UI distinguishes known and future bounds 
+154 checks passed

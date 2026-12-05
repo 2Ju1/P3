@@ -1,0 +1,62 @@
+{
+  "url": "http://127.0.0.1:3857/",
+  "title": "PRISM · Data1 Research",
+  "chapters_observed": [
+    "Overview",
+    "Data Quality",
+    "Market & Time",
+    "Popularity Patterns",
+    "Longevity & Expansion",
+    "Statistical Analysis",
+    "Prediction",
+    "Advanced Explorer"
+  ],
+  "subtabs_observed": [
+    "성과 정의",
+    "곡별 국가 경로/곡별 확산 지도",
+    "Project2 재구성",
+    "RQ1",
+    "RQ2",
+    "RQ3",
+    "민감도와 해석",
+    "원래 그림 90개",
+    "초기 인기와 미래 성과",
+    "작은 출발과 확산",
+    "인기 변화 유형",
+    "첫 주 활동과 이후 확산",
+    "참고 검증 · 아티스트 그룹 교차검증"
+  ],
+  "filters_observed": [
+    "시장 인기 지표: 절대 평균→표준화 log 소비량",
+    "미래 Output: 후속 등장일→추가 국가 수",
+    "RQ2 시점: 첫날→첫 7일, 차이 +23.041→+10.448일"
+  ],
+  "viewport_checks": [
+    {
+      "width": 390,
+      "height": 844,
+      "document_width": 390,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "document_width": 1440,
+      "overflow": false
+    }
+  ],
+  "browser_console_errors_observed": [],
+  "mobile_sidebar_autoclose_observed": true,
+  "http_status": 200,
+  "public_deployment": false,
+  "build": "20261205-storyline-6",
+  "reader_facing_checkpoints_removed": true,
+  "prediction_design_label_and_future_window_observed": "첫날 정보 → 공통 8–90일 성과; 상한 83일",
+  "early_expansion_observed": {
+    "all_n": 34008,
+    "no_early_expansion_n": 30936,
+    "active4_7_all_pct": 10.5,
+    "active4_7_no_early_pct": 5.4
+  },
+  "recovery": "iCloud dataless 파일을 Finder 지금 다운로드로 복구, 서버 재실행 후 새 브라우저 세션 확인"
+}
